@@ -1,0 +1,151 @@
+SupplierID,SupplierName,City,Country,Capabilities,SupplierTier,LeadTimeDays,RiskRating,Certification,ActiveStatus
+SUP0001,Vertex Electronics 001,Austin,USA,Semiconductor fabrication,Tier 2,20,Low,ISO 14001,Active
+SUP0002,Delta Power Systems 002,San Jose,USA,PCB assembly,Tier 2,7,Low,ISO 9001,Active
+SUP0003,Prime Memory 003,Singapore,Singapore,Optical components,Tier 1,17,High,RoHS Compliant,Under Review
+SUP0004,MicroForge Solutions 004,Singapore,Singapore,Optical components,Tier 1,60,Low,ISO 14001,Under Review
+SUP0005,Summit Displays 005,Chennai,India,Battery cells,Tier 1,53,Medium,ISO 9001,Active
+SUP0006,Vertex Electronics 006,Noida,India,Memory modules,Tier 3,43,Medium,ISO 9001,Under Review
+SUP0007,Vertex Electronics 007,Munich,Germany,Connectors,Tier 1,23,High,RoHS Compliant,Active
+SUP0008,Quantum Circuits 008,Dresden,Germany,PCB assembly,Tier 1,19,Medium,ISO 9001,Active
+SUP0009,Titanium Parts 009,Taipei,Taiwan,Camera modules,Tier 2,58,Medium,ISO 14001,Active
+SUP0010,Quantum Circuits 010,Pune,India,Camera modules,Tier 2,48,High,ISO 9001,Active
+SUP0011,EastBridge Technologies 011,Munich,Germany,Battery cells,Tier 2,22,High,RoHS Compliant,Active
+SUP0012,Precision Optics 012,San Jose,USA,Semiconductor fabrication,Tier 1,7,Medium,ISO 27001,Active
+SUP0013,Quantum Circuits 013,Suzhou,China,Optical components,Tier 3,25,Low,ISO 27001,Under Review
+SUP0014,MicroForge Solutions 014,Austin,USA,Battery cells,Tier 1,20,High,RoHS Compliant,Active
+SUP0015,Silverline Sensors 015,Warsaw,Poland,Connectors,Tier 3,30,Medium,ISO 14001,Active
+SUP0016,Pacific Connectors 016,Bangkok,Thailand,PCB assembly,Tier 2,60,Low,ISO 14001,Active
+SUP0017,EverBright Panels 017,San Jose,USA,Optical components,Tier 1,29,High,ISO 27001,Active
+SUP0018,NovaSilicon 018,Munich,Germany,PCB assembly,Tier 2,39,Medium,IATF 16949,Active
+SUP0019,EverBright Panels 019,Bengaluru,India,Battery cells,Tier 2,51,High,IATF 16949,Active
+SUP0020,Vertex Electronics 020,Bangkok,Thailand,Camera modules,Tier 3,37,High,ISO 14001,Active
+SUP0021,BluePeak Materials 021,Pune,India,Power management,Tier 3,38,Low,RoHS Compliant,Active
+SUP0022,NovaSilicon 022,Hanoi,Vietnam,PCB assembly,Tier 3,58,Medium,ISO 14001,Active
+SUP0023,Silverline Sensors 023,Singapore,Singapore,PCB assembly,Tier 1,36,Low,RoHS Compliant,Active
+SUP0024,Pacific Connectors 024,Seoul,South Korea,Power management,Tier 1,38,High,ISO 27001,Active
+SUP0025,Quantum Circuits 025,Munich,Germany,Camera modules,Tier 2,47,High,IATF 16949,Under Review
+SUP0026,MicroForge Solutions 026,Bangkok,Thailand,PCB assembly,Tier 1,9,Medium,ISO 9001,Active
+SUP0027,EastBridge Technologies 027,Dresden,Germany,Semiconductor fabrication,Tier 1,45,Low,ISO 14001,Active
+SUP0028,Precision Optics 028,Shanghai,China,PCB assembly,Tier 2,22,High,ISO 27001,Active
+SUP0029,Pioneer Semiconductors 029,Munich,Germany,Optical components,Tier 2,20,Medium,ISO 27001,Active
+SUP0030,Vertex Electronics 030,Taipei,Taiwan,Connectors,Tier 2,31,Medium,ISO 9001,Active
+SUP0031,Titanium Parts 031,Shanghai,China,Memory modules,Tier 3,11,Low,ISO 14001,Active
+SUP0032,MicroForge Solutions 032,Munich,Germany,Battery cells,Tier 2,22,Medium,ISO 14001,Active
+SUP0033,Delta Power Systems 033,Ho Chi Minh City,Vietnam,PCB assembly,Tier 1,39,Low,ISO 9001,Active
+SUP0034,EverBright Panels 034,Tokyo,Japan,Thermal components,Tier 2,60,Medium,ISO 9001,Active
+SUP0035,NovaSilicon 035,Noida,India,Connectors,Tier 1,55,Medium,IATF 16949,Under Review
+SUP0036,Delta Power Systems 036,Tijuana,Mexico,Thermal components,Tier 1,23,Low,ISO 9001,Active
+SUP0037,Precision Optics 037,Warsaw,Poland,Semiconductor fabrication,Tier 1,35,High,RoHS Compliant,Active
+SUP0038,Prime Memory 038,Shanghai,China,PCB assembly,Tier 3,9,High,ISO 9001,Active
+SUP0039,Vertex Electronics 039,Noida,India,Optical components,Tier 1,43,Low,RoHS Compliant,Active
+SUP0040,Silverline Sensors 040,Gurugram,India,Optical components,Tier 2,21,Low,IATF 16949,Active
+SUP0041,Titanium Parts 041,Penang,Malaysia,Battery cells,Tier 2,24,Medium,IATF 16949,Active
+SUP0042,MicroForge Solutions 042,Shenzhen,China,Optical components,Tier 3,11,Low,RoHS Compliant,Active
+SUP0043,Summit Displays 043,Bangkok,Thailand,Battery cells,Tier 3,9,Low,IATF 16949,Active
+SUP0044,MicroForge Solutions 044,Tokyo,Japan,Power management,Tier 2,44,High,RoHS Compliant,Active
+SUP0045,Delta Power Systems 045,San Jose,USA,Camera modules,Tier 3,11,Low,IATF 16949,Active
+SUP0046,Delta Power Systems 046,Taipei,Taiwan,Battery cells,Tier 1,43,Low,IATF 16949,Active
+SUP0047,Summit Displays 047,San Jose,USA,Power management,Tier 2,59,Low,ISO 9001,Under Review
+SUP0048,Apex Components 048,Penang,Malaysia,Semiconductor fabrication,Tier 1,13,High,IATF 16949,Active
+SUP0049,MicroForge Solutions 049,Warsaw,Poland,Power management,Tier 2,40,Low,ISO 9001,Active
+SUP0050,Pioneer Semiconductors 050,Tijuana,Mexico,Power management,Tier 1,28,High,RoHS Compliant,Active
+SUP0051,Pioneer Semiconductors 051,Gurugram,India,Semiconductor fabrication,Tier 1,55,Low,IATF 16949,Active
+SUP0052,EastBridge Technologies 052,San Jose,USA,PCB assembly,Tier 2,40,Medium,RoHS Compliant,Active
+SUP0053,BluePeak Materials 053,Singapore,Singapore,Battery cells,Tier 3,6,Low,IATF 16949,Under Review
+SUP0054,EastBridge Technologies 054,San Jose,USA,Camera modules,Tier 1,49,Low,ISO 27001,Active
+SUP0055,EastBridge Technologies 055,Hanoi,Vietnam,Display panels,Tier 3,34,Medium,IATF 16949,Active
+SUP0056,NovaSilicon 056,Singapore,Singapore,Display panels,Tier 2,22,Low,IATF 16949,Active
+SUP0057,Prime Memory 057,Austin,USA,Connectors,Tier 2,58,High,IATF 16949,Active
+SUP0058,Summit Displays 058,Taipei,Taiwan,Battery cells,Tier 2,21,Low,ISO 9001,Under Review
+SUP0059,Precision Optics 059,Pune,India,Connectors,Tier 2,37,Low,ISO 27001,Active
+SUP0060,Apex Components 060,Penang,Malaysia,Connectors,Tier 1,56,High,ISO 14001,Active
+SUP0061,Orion Microtech 061,Gurugram,India,Memory modules,Tier 2,47,Low,IATF 16949,Active
+SUP0062,EverBright Panels 062,San Jose,USA,Memory modules,Tier 2,23,High,ISO 14001,Active
+SUP0063,Titanium Parts 063,Gurugram,India,Battery cells,Tier 2,24,Medium,RoHS Compliant,Active
+SUP0064,NexGen Batteries 064,Bengaluru,India,Display panels,Tier 2,42,High,IATF 16949,Under Review
+SUP0065,MicroForge Solutions 065,Ho Chi Minh City,Vietnam,Display panels,Tier 2,55,High,ISO 14001,Active
+SUP0066,Prime Memory 066,Bengaluru,India,Optical components,Tier 1,57,Low,IATF 16949,Active
+SUP0067,Pioneer Semiconductors 067,Osaka,Japan,Semiconductor fabrication,Tier 1,35,High,ISO 9001,Under Review
+SUP0068,Silverline Sensors 068,Gurugram,India,Display panels,Tier 2,29,Medium,ISO 27001,Active
+SUP0069,NovaSilicon 069,Seoul,South Korea,PCB assembly,Tier 2,19,Low,RoHS Compliant,Under Review
+SUP0070,Delta Power Systems 070,Shanghai,China,Display panels,Tier 3,12,Medium,ISO 14001,Under Review
+SUP0071,Prime Memory 071,San Jose,USA,Power management,Tier 2,53,Medium,RoHS Compliant,Under Review
+SUP0072,MicroForge Solutions 072,Munich,Germany,Battery cells,Tier 2,35,Medium,IATF 16949,Active
+SUP0073,Summit Displays 073,Austin,USA,Power management,Tier 2,20,Medium,ISO 27001,Active
+SUP0074,NexGen Batteries 074,Tijuana,Mexico,Display panels,Tier 1,25,High,ISO 9001,Active
+SUP0075,EastBridge Technologies 075,Seoul,South Korea,Connectors,Tier 2,50,Low,ISO 9001,Under Review
+SUP0076,Precision Optics 076,Gurugram,India,Power management,Tier 2,8,Low,ISO 27001,Under Review
+SUP0077,NovaSilicon 077,Dresden,Germany,Optical components,Tier 2,5,Medium,IATF 16949,Under Review
+SUP0078,Delta Power Systems 078,Gurugram,India,Power management,Tier 2,19,Medium,ISO 14001,Active
+SUP0079,Pacific Connectors 079,Gurugram,India,Semiconductor fabrication,Tier 2,47,High,ISO 27001,Active
+SUP0080,Pioneer Semiconductors 080,Ho Chi Minh City,Vietnam,Optical components,Tier 2,30,High,RoHS Compliant,Active
+SUP0081,EverBright Panels 081,Suzhou,China,Battery cells,Tier 3,16,Low,IATF 16949,Under Review
+SUP0082,Quantum Circuits 082,Chennai,India,Thermal components,Tier 1,53,Medium,IATF 16949,Under Review
+SUP0083,Orion Microtech 083,Penang,Malaysia,Thermal components,Tier 1,39,Low,IATF 16949,Active
+SUP0084,Orion Microtech 084,Austin,USA,Semiconductor fabrication,Tier 2,20,Low,ISO 9001,Active
+SUP0085,Pioneer Semiconductors 085,Singapore,Singapore,Thermal components,Tier 2,41,Low,ISO 27001,Active
+SUP0086,BluePeak Materials 086,Pune,India,Optical components,Tier 2,52,High,ISO 9001,Active
+SUP0087,Vertex Electronics 087,Bengaluru,India,Optical components,Tier 1,24,High,ISO 27001,Under Review
+SUP0088,Quantum Circuits 088,Tijuana,Mexico,PCB assembly,Tier 2,58,High,ISO 14001,Active
+SUP0089,NexGen Batteries 089,Tijuana,Mexico,Optical components,Tier 3,55,High,ISO 9001,Active
+SUP0090,EverBright Panels 090,Munich,Germany,Memory modules,Tier 1,46,Medium,ISO 9001,Under Review
+SUP0091,Vertex Electronics 091,Hanoi,Vietnam,Connectors,Tier 3,45,Medium,ISO 14001,Under Review
+SUP0092,Prime Memory 092,Tokyo,Japan,Camera modules,Tier 2,39,Medium,ISO 27001,Under Review
+SUP0093,Silverline Sensors 093,Warsaw,Poland,Camera modules,Tier 1,20,Low,IATF 16949,Under Review
+SUP0094,MicroForge Solutions 094,Singapore,Singapore,Optical components,Tier 2,29,Medium,ISO 9001,Under Review
+SUP0095,BluePeak Materials 095,Chennai,India,Thermal components,Tier 1,56,Medium,IATF 16949,Active
+SUP0096,Summit Displays 096,Eindhoven,Netherlands,Power management,Tier 1,17,Low,ISO 14001,Under Review
+SUP0097,Delta Power Systems 097,Hanoi,Vietnam,Display panels,Tier 2,46,High,ISO 27001,Under Review
+SUP0098,Orion Microtech 098,Shenzhen,China,Camera modules,Tier 1,49,Low,IATF 16949,Active
+SUP0099,Delta Power Systems 099,Hanoi,Vietnam,Power management,Tier 1,52,High,IATF 16949,Active
+SUP0100,MicroForge Solutions 100,Tijuana,Mexico,Camera modules,Tier 1,19,Low,ISO 14001,Active
+SUP0101,Delta Power Systems 101,Taipei,Taiwan,Battery cells,Tier 1,52,Medium,IATF 16949,Active
+SUP0102,Quantum Circuits 102,Taipei,Taiwan,Camera modules,Tier 1,16,Medium,ISO 9001,Active
+SUP0103,Apex Components 103,Penang,Malaysia,Semiconductor fabrication,Tier 2,49,Low,ISO 27001,Active
+SUP0104,Silverline Sensors 104,Shenzhen,China,Camera modules,Tier 2,33,Medium,ISO 14001,Active
+SUP0105,Pacific Connectors 105,Penang,Malaysia,PCB assembly,Tier 3,30,Medium,ISO 9001,Active
+SUP0106,Pioneer Semiconductors 106,Seoul,South Korea,Optical components,Tier 3,10,Low,ISO 9001,Under Review
+SUP0107,Atlas Cooling 107,Eindhoven,Netherlands,Optical components,Tier 1,38,Medium,ISO 27001,Under Review
+SUP0108,Silverline Sensors 108,Bengaluru,India,Connectors,Tier 1,44,Low,RoHS Compliant,Active
+SUP0109,Quantum Circuits 109,Osaka,Japan,Camera modules,Tier 2,15,Low,ISO 14001,Active
+SUP0110,NovaSilicon 110,Tokyo,Japan,Connectors,Tier 2,43,Medium,IATF 16949,Active
+SUP0111,NexGen Batteries 111,Singapore,Singapore,Camera modules,Tier 2,34,Low,ISO 14001,Active
+SUP0112,Silverline Sensors 112,Austin,USA,Display panels,Tier 2,39,Low,ISO 14001,Active
+SUP0113,Orion Microtech 113,Seoul,South Korea,Semiconductor fabrication,Tier 1,24,High,RoHS Compliant,Active
+SUP0114,Vertex Electronics 114,Ho Chi Minh City,Vietnam,Thermal components,Tier 2,49,Medium,IATF 16949,Under Review
+SUP0115,Orion Microtech 115,Ho Chi Minh City,Vietnam,Optical components,Tier 1,32,High,IATF 16949,Active
+SUP0116,Orion Microtech 116,Shenzhen,China,Display panels,Tier 3,58,High,RoHS Compliant,Active
+SUP0117,Summit Displays 117,San Jose,USA,Optical components,Tier 1,53,Low,ISO 27001,Under Review
+SUP0118,BluePeak Materials 118,Penang,Malaysia,Optical components,Tier 2,57,Medium,ISO 9001,Under Review
+SUP0119,EverBright Panels 119,Pune,India,Memory modules,Tier 1,11,Low,IATF 16949,Under Review
+SUP0120,Pacific Connectors 120,Tijuana,Mexico,Camera modules,Tier 2,30,High,ISO 9001,Under Review
+SUP0121,Precision Optics 121,Suzhou,China,Camera modules,Tier 1,54,Medium,RoHS Compliant,Active
+SUP0122,Delta Power Systems 122,San Jose,USA,Thermal components,Tier 2,17,High,IATF 16949,Under Review
+SUP0123,MicroForge Solutions 123,Austin,USA,Semiconductor fabrication,Tier 1,40,Low,IATF 16949,Under Review
+SUP0124,Pacific Connectors 124,Tijuana,Mexico,PCB assembly,Tier 1,45,High,ISO 14001,Active
+SUP0125,Delta Power Systems 125,Bengaluru,India,Semiconductor fabrication,Tier 2,10,Low,ISO 9001,Under Review
+SUP0126,Pioneer Semiconductors 126,Taipei,Taiwan,Thermal components,Tier 3,23,High,IATF 16949,Under Review
+SUP0127,Pacific Connectors 127,Hanoi,Vietnam,Display panels,Tier 2,14,Medium,ISO 14001,Active
+SUP0128,Summit Displays 128,Suzhou,China,Connectors,Tier 1,55,High,IATF 16949,Active
+SUP0129,NexGen Batteries 129,Bengaluru,India,Optical components,Tier 2,47,Medium,ISO 14001,Under Review
+SUP0130,Pacific Connectors 130,Munich,Germany,Memory modules,Tier 1,53,High,ISO 27001,Under Review
+SUP0131,Quantum Circuits 131,Chennai,India,Display panels,Tier 2,19,Medium,ISO 9001,Active
+SUP0132,Pacific Connectors 132,Warsaw,Poland,Connectors,Tier 2,47,High,ISO 14001,Under Review
+SUP0133,Pioneer Semiconductors 133,Shanghai,China,Power management,Tier 3,26,Low,ISO 27001,Active
+SUP0134,MicroForge Solutions 134,Bangkok,Thailand,Semiconductor fabrication,Tier 2,31,High,ISO 14001,Active
+SUP0135,Summit Displays 135,Hanoi,Vietnam,Memory modules,Tier 2,30,High,ISO 9001,Active
+SUP0136,Delta Power Systems 136,San Jose,USA,Connectors,Tier 3,45,High,ISO 27001,Active
+SUP0137,Orion Microtech 137,Eindhoven,Netherlands,Display panels,Tier 2,23,Low,ISO 9001,Under Review
+SUP0138,Vertex Electronics 138,Taipei,Taiwan,Thermal components,Tier 1,24,Low,ISO 9001,Active
+SUP0139,NexGen Batteries 139,Shanghai,China,Memory modules,Tier 2,14,Low,RoHS Compliant,Under Review
+SUP0140,BluePeak Materials 140,Dresden,Germany,Battery cells,Tier 1,44,Medium,RoHS Compliant,Active
+SUP0141,Silverline Sensors 141,Hanoi,Vietnam,Battery cells,Tier 1,45,Medium,ISO 27001,Active
+SUP0142,NovaSilicon 142,San Jose,USA,Thermal components,Tier 3,48,High,ISO 14001,Active
+SUP0143,CoreLink Systems 143,Ho Chi Minh City,Vietnam,Optical components,Tier 1,32,High,IATF 16949,Under Review
+SUP0144,Quantum Circuits 144,Bengaluru,India,Connectors,Tier 3,11,Low,ISO 27001,Active
+SUP0145,NexGen Batteries 145,Dresden,Germany,Camera modules,Tier 1,58,High,ISO 27001,Active
+SUP0146,Silverline Sensors 146,Shenzhen,China,Semiconductor fabrication,Tier 3,52,Medium,IATF 16949,Active
+SUP0147,CoreLink Systems 147,Eindhoven,Netherlands,Display panels,Tier 2,44,Medium,ISO 14001,Active
+SUP0148,Apex Components 148,Austin,USA,Camera modules,Tier 2,7,High,IATF 16949,Active
+SUP0149,NexGen Batteries 149,Suzhou,China,Memory modules,Tier 2,16,Low,ISO 14001,Active
+SUP0150,Prime Memory 150,Bangkok,Thailand,Camera modules,Tier 3,21,Medium,IATF 16949,Active
