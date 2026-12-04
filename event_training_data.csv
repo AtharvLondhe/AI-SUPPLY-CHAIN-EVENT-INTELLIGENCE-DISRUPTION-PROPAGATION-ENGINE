@@ -1,0 +1,16 @@
+EventText,EventCategory
+Heavy flooding disrupted factory operations,Natural Disaster
+Earthquake damaged manufacturing facilities,Natural Disaster
+Cyclone affected electronic production,Natural Disaster
+Shipment delayed during transportation,Transportation Disruption
+Truck delivery delayed due to road blockage,Transportation Disruption
+Cargo transport disrupted due to bad weather,Transportation Disruption
+Supplier stopped component deliveries,Supplier Disruption
+Supplier failed to provide raw materials,Supplier Disruption
+Component shortage reported by supplier,Supplier Disruption
+Factory production line stopped,Production Disruption
+Manufacturing equipment failure halted production,Production Disruption
+Production capacity reduced due to machine breakdown,Production Disruption
+Government announced new trade restrictions,Geopolitical Event
+International sanctions affected electronic imports,Geopolitical Event
+New export restrictions announced by government,Geopolitical Event

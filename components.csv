@@ -1,0 +1,151 @@
+﻿PartNumber,ComponentName,Category,SupplierID,UnitCostUSD,Criticality,StandardLeadTimeDays,ApprovedAlternativeAvailable
+CMP-00001,Camera Module 001,Camera,SUP0123,253.1,High,22,Yes
+CMP-00002,Connector Module 002,Connector,SUP0147,245.35,Critical,26,Yes
+CMP-00003,Processor Module 003,Processor,SUP0075,130.86,Low,26,No
+CMP-00004,Chassis Module 004,Chassis,SUP0066,216.63,Medium,38,No
+CMP-00005,Chassis Module 005,Chassis,SUP0144,123.69,Low,43,Yes
+CMP-00006,Processor Module 006,Processor,SUP0063,302.09,Medium,44,Yes
+CMP-00007,Memory Module 007,Memory,SUP0014,187.16,Critical,10,Yes
+CMP-00008,Wireless Module Module 008,Wireless Module,SUP0002,440.1,Medium,30,No
+CMP-00009,Connector Module 009,Connector,SUP0123,91.36,High,24,No
+CMP-00010,Memory Module 010,Memory,SUP0016,294.23,Medium,38,Yes
+CMP-00011,Motherboard Module 011,Motherboard,SUP0045,397.25,Medium,6,No
+CMP-00012,Storage Module 012,Storage,SUP0127,421.6,High,6,Yes
+CMP-00013,Cooling Module 013,Cooling,SUP0077,272.05,High,22,No
+CMP-00014,Wireless Module Module 014,Wireless Module,SUP0140,223.27,Medium,36,No
+CMP-00015,Display Module 015,Display,SUP0070,364.35,High,14,No
+CMP-00016,Chassis Module 016,Chassis,SUP0066,85.42,High,54,No
+CMP-00017,Connector Module 017,Connector,SUP0146,341.26,Medium,43,No
+CMP-00018,Wireless Module Module 018,Wireless Module,SUP0110,148.91,Critical,46,Yes
+CMP-00019,Storage Module 019,Storage,SUP0048,215.9,Medium,4,No
+CMP-00020,Display Module 020,Display,SUP0099,202.14,High,25,No
+CMP-00021,Chassis Module 021,Chassis,SUP0150,258.65,High,45,No
+CMP-00022,Processor Module 022,Processor,SUP0061,301.17,Critical,23,Yes
+CMP-00023,Connector Module 023,Connector,SUP0104,227.13,High,48,Yes
+CMP-00024,Camera Module 024,Camera,SUP0076,277.35,Medium,12,No
+CMP-00025,Power IC Module 025,Power IC,SUP0040,336.99,High,30,No
+CMP-00026,Connector Module 026,Connector,SUP0138,371.87,Medium,47,Yes
+CMP-00027,Power IC Module 027,Power IC,SUP0135,238.62,High,8,Yes
+CMP-00028,Wireless Module Module 028,Wireless Module,SUP0016,406.49,Medium,40,Yes
+CMP-00029,Camera Module 029,Camera,SUP0043,384.81,Critical,11,Yes
+CMP-00030,Power IC Module 030,Power IC,SUP0150,42.74,Critical,55,Yes
+CMP-00031,Storage Module 031,Storage,SUP0117,231.94,Critical,40,Yes
+CMP-00032,Power IC Module 032,Power IC,SUP0144,303.4,High,50,Yes
+CMP-00033,Battery Module 033,Battery,SUP0102,367.77,Medium,41,Yes
+CMP-00034,Motherboard Module 034,Motherboard,SUP0012,156.35,Low,38,Yes
+CMP-00035,Power IC Module 035,Power IC,SUP0018,16.22,Critical,15,Yes
+CMP-00036,Camera Module 036,Camera,SUP0108,446.8,Critical,32,No
+CMP-00037,Memory Module 037,Memory,SUP0097,307.86,Medium,45,No
+CMP-00038,Storage Module 038,Storage,SUP0031,446.8,Critical,37,Yes
+CMP-00039,Processor Module 039,Processor,SUP0058,340.77,High,33,No
+CMP-00040,Motherboard Module 040,Motherboard,SUP0137,370.87,Medium,33,No
+CMP-00041,Battery Module 041,Battery,SUP0040,86.44,Low,6,No
+CMP-00042,Display Module 042,Display,SUP0005,94.32,Low,42,Yes
+CMP-00043,Cooling Module 043,Cooling,SUP0115,303.07,Low,19,Yes
+CMP-00044,Power IC Module 044,Power IC,SUP0103,106.98,Medium,52,Yes
+CMP-00045,Wireless Module Module 045,Wireless Module,SUP0036,447.08,Medium,50,No
+CMP-00046,Cooling Module 046,Cooling,SUP0148,348.1,High,19,No
+CMP-00047,Connector Module 047,Connector,SUP0037,235.52,Critical,23,No
+CMP-00048,Wireless Module Module 048,Wireless Module,SUP0016,426.94,Medium,44,No
+CMP-00049,Power IC Module 049,Power IC,SUP0143,23,High,45,No
+CMP-00050,Camera Module 050,Camera,SUP0135,313.95,Critical,13,No
+CMP-00051,Storage Module 051,Storage,SUP0097,339.98,Critical,19,Yes
+CMP-00052,Chassis Module 052,Chassis,SUP0077,66.67,Critical,7,No
+CMP-00053,Wireless Module Module 053,Wireless Module,SUP0107,239.44,Critical,19,No
+CMP-00054,Camera Module 054,Camera,SUP0053,291.72,Critical,27,Yes
+CMP-00055,Chassis Module 055,Chassis,SUP0138,373.57,Low,21,No
+CMP-00056,Memory Module 056,Memory,SUP0011,86.3,Medium,34,Yes
+CMP-00057,Battery Module 057,Battery,SUP0086,430.74,Low,17,Yes
+CMP-00058,Chassis Module 058,Chassis,SUP0031,449.81,Critical,19,Yes
+CMP-00059,Display Module 059,Display,SUP0102,249.33,High,28,No
+CMP-00060,Connector Module 060,Connector,SUP0137,162.95,High,27,No
+CMP-00061,Memory Module 061,Memory,SUP0120,361.66,Critical,52,No
+CMP-00062,Camera Module 062,Camera,SUP0053,142.19,Low,40,Yes
+CMP-00063,Processor Module 063,Processor,SUP0038,118.83,Critical,22,Yes
+CMP-00064,Camera Module 064,Camera,SUP0051,105.05,Medium,35,No
+CMP-00065,Power IC Module 065,Power IC,SUP0066,435,Critical,33,Yes
+CMP-00066,Storage Module 066,Storage,SUP0091,64.7,Critical,15,Yes
+CMP-00067,Processor Module 067,Processor,SUP0135,377.9,Low,46,Yes
+CMP-00068,Motherboard Module 068,Motherboard,SUP0002,63.6,Medium,8,Yes
+CMP-00069,Display Module 069,Display,SUP0003,228.57,High,7,No
+CMP-00070,Processor Module 070,Processor,SUP0125,4.96,Critical,4,Yes
+CMP-00071,Chassis Module 071,Chassis,SUP0136,125.08,High,5,No
+CMP-00072,Memory Module 072,Memory,SUP0046,413.29,Medium,19,Yes
+CMP-00073,Battery Module 073,Battery,SUP0135,367.22,High,54,No
+CMP-00074,Camera Module 074,Camera,SUP0021,431.77,Critical,40,Yes
+CMP-00075,Battery Module 075,Battery,SUP0058,308.45,Low,45,Yes
+CMP-00076,Motherboard Module 076,Motherboard,SUP0024,171.91,Critical,7,Yes
+CMP-00077,Memory Module 077,Memory,SUP0044,225.94,Critical,45,No
+CMP-00078,Memory Module 078,Memory,SUP0145,402.87,Low,18,Yes
+CMP-00079,Power IC Module 079,Power IC,SUP0146,123.45,Low,47,No
+CMP-00080,Cooling Module 080,Cooling,SUP0140,296.83,Medium,24,Yes
+CMP-00081,Cooling Module 081,Cooling,SUP0054,66.6,Critical,8,No
+CMP-00082,Cooling Module 082,Cooling,SUP0042,109.73,Critical,47,No
+CMP-00083,Chassis Module 083,Chassis,SUP0099,64.7,Low,36,No
+CMP-00084,Memory Module 084,Memory,SUP0014,197.82,Low,25,No
+CMP-00085,Processor Module 085,Processor,SUP0084,286.09,Critical,35,Yes
+CMP-00086,Wireless Module Module 086,Wireless Module,SUP0092,423.63,Critical,15,No
+CMP-00087,Cooling Module 087,Cooling,SUP0022,134.33,Medium,49,Yes
+CMP-00088,Battery Module 088,Battery,SUP0022,71.09,Medium,51,No
+CMP-00089,Camera Module 089,Camera,SUP0082,49.73,Low,23,No
+CMP-00090,Battery Module 090,Battery,SUP0093,47.8,Low,15,No
+CMP-00091,Wireless Module Module 091,Wireless Module,SUP0115,250.52,Critical,10,Yes
+CMP-00092,Camera Module 092,Camera,SUP0023,250.29,High,28,Yes
+CMP-00093,Motherboard Module 093,Motherboard,SUP0075,175.73,Low,50,Yes
+CMP-00094,Wireless Module Module 094,Wireless Module,SUP0147,77.97,Critical,14,Yes
+CMP-00095,Battery Module 095,Battery,SUP0069,122.25,Medium,8,Yes
+CMP-00096,Battery Module 096,Battery,SUP0112,190.65,Critical,54,Yes
+CMP-00097,Battery Module 097,Battery,SUP0093,425.01,Critical,42,Yes
+CMP-00098,Memory Module 098,Memory,SUP0118,62.7,Low,29,No
+CMP-00099,Camera Module 099,Camera,SUP0098,199.22,Critical,45,Yes
+CMP-00100,Camera Module 100,Camera,SUP0077,272.24,Medium,34,No
+CMP-00101,Motherboard Module 101,Motherboard,SUP0046,435.99,High,51,No
+CMP-00102,Display Module 102,Display,SUP0148,148,High,54,No
+CMP-00103,Memory Module 103,Memory,SUP0094,419.57,Medium,41,Yes
+CMP-00104,Processor Module 104,Processor,SUP0141,428.95,Critical,49,Yes
+CMP-00105,Battery Module 105,Battery,SUP0113,374.41,Low,54,No
+CMP-00106,Storage Module 106,Storage,SUP0128,285.73,Medium,20,Yes
+CMP-00107,Motherboard Module 107,Motherboard,SUP0109,35.14,Critical,41,No
+CMP-00108,Wireless Module Module 108,Wireless Module,SUP0137,415.73,Critical,38,Yes
+CMP-00109,Chassis Module 109,Chassis,SUP0093,403.18,Low,10,Yes
+CMP-00110,Storage Module 110,Storage,SUP0091,291.86,Low,40,No
+CMP-00111,Motherboard Module 111,Motherboard,SUP0085,49.46,Low,20,Yes
+CMP-00112,Chassis Module 112,Chassis,SUP0131,234.42,Medium,32,No
+CMP-00113,Power IC Module 113,Power IC,SUP0101,348.01,Medium,26,Yes
+CMP-00114,Memory Module 114,Memory,SUP0124,134.35,Low,11,Yes
+CMP-00115,Battery Module 115,Battery,SUP0090,155.69,Medium,37,No
+CMP-00116,Power IC Module 116,Power IC,SUP0090,45.74,Critical,24,Yes
+CMP-00117,Processor Module 117,Processor,SUP0077,364.96,Low,5,No
+CMP-00118,Connector Module 118,Connector,SUP0028,360.42,Medium,37,Yes
+CMP-00119,Storage Module 119,Storage,SUP0142,150.28,Critical,33,Yes
+CMP-00120,Connector Module 120,Connector,SUP0104,84.63,Critical,29,Yes
+CMP-00121,Power IC Module 121,Power IC,SUP0051,267.31,Critical,4,Yes
+CMP-00122,Battery Module 122,Battery,SUP0053,339.04,Low,40,Yes
+CMP-00123,Storage Module 123,Storage,SUP0138,165.88,Medium,33,Yes
+CMP-00124,Connector Module 124,Connector,SUP0068,388.46,High,42,No
+CMP-00125,Cooling Module 125,Cooling,SUP0101,53.18,High,33,Yes
+CMP-00126,Cooling Module 126,Cooling,SUP0077,266.4,Medium,24,Yes
+CMP-00127,Battery Module 127,Battery,SUP0062,54.39,High,48,Yes
+CMP-00128,Motherboard Module 128,Motherboard,SUP0131,189.37,Medium,40,No
+CMP-00129,Storage Module 129,Storage,SUP0109,220.03,Medium,39,Yes
+CMP-00130,Battery Module 130,Battery,SUP0126,64.85,High,32,Yes
+CMP-00131,Processor Module 131,Processor,SUP0092,219.1,Medium,28,No
+CMP-00132,Connector Module 132,Connector,SUP0105,222.29,Critical,35,Yes
+CMP-00133,Cooling Module 133,Cooling,SUP0022,15.83,Medium,22,Yes
+CMP-00134,Display Module 134,Display,SUP0071,242.85,Medium,53,No
+CMP-00135,Chassis Module 135,Chassis,SUP0145,348.1,Critical,39,Yes
+CMP-00136,Memory Module 136,Memory,SUP0147,122.01,High,38,Yes
+CMP-00137,Wireless Module Module 137,Wireless Module,SUP0113,99.91,Critical,10,Yes
+CMP-00138,Processor Module 138,Processor,SUP0077,203.48,High,9,No
+CMP-00139,Display Module 139,Display,SUP0031,96.03,High,49,No
+CMP-00140,Cooling Module 140,Cooling,SUP0043,64.38,Medium,17,Yes
+CMP-00141,Camera Module 141,Camera,SUP0146,240.46,Medium,24,No
+CMP-00142,Cooling Module 142,Cooling,SUP0075,121.77,Low,12,No
+CMP-00143,Battery Module 143,Battery,SUP0016,390.44,Medium,48,Yes
+CMP-00144,Storage Module 144,Storage,SUP0064,320.7,Medium,52,No
+CMP-00145,Storage Module 145,Storage,SUP0126,260.69,High,44,No
+CMP-00146,Power IC Module 146,Power IC,SUP0097,35.83,Low,29,No
+CMP-00147,Power IC Module 147,Power IC,SUP0095,427.71,High,41,Yes
+CMP-00148,Chassis Module 148,Chassis,SUP0024,437.52,High,8,No
+CMP-00149,Motherboard Module 149,Motherboard,SUP0056,371.53,Critical,21,No
+CMP-00150,Camera Module 150,Camera,SUP0073,247.2,Medium,40,No

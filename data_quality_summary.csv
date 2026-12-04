@@ -1,0 +1,9 @@
+Table,Total_Records,Missing_Values,Duplicate_Rows,Duplicate_IDs
+Supplier,150,0,0,0
+Facility,150,0,0,0
+Components,150,0,0,0
+Products,150,0,0,0
+Shipments,150,0,0,0
+Events,150,0,0,0
+Orders,150,0,0,0
+Dependencies,150,0,0,0

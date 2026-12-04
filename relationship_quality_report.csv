@@ -1,0 +1,10 @@
+Source,Source_Column,Target,Target_Column,Unmatched_IDs,Status
+Components,SupplierID,Supplier,SupplierID,0,PASS
+Products,ProductionLocation,Facility,FacilityID,0,PASS
+Shipments,SupplierID,Supplier,SupplierID,0,PASS
+Shipments,PartNumber,Components,PartNumber,0,PASS
+Shipments,OriginFacilityID,Facility,FacilityID,0,PASS
+Shipments,DestinationFacilityID,Facility,FacilityID,0,PASS
+Events,LocationFacilityID,Facility,FacilityID,0,PASS
+Orders,SKU,Products,SKU,0,PASS
+Orders,DestinationFacilityID,Facility,FacilityID,0,PASS

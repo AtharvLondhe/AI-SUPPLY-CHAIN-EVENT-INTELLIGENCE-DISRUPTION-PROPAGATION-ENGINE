@@ -1,0 +1,31 @@
+Actual_EventType,Predicted_EventType
+Power Disruption,Power Disruption
+Port Closure,Port Closure
+Regulatory Change,Regulatory Change
+Facility Outage,Facility Outage
+Supplier Capacity Reduction,Supplier Capacity Reduction
+Port Closure,Port Closure
+Port Closure,Port Closure
+Labor Strike,Labor Strike
+Regulatory Change,Regulatory Change
+Power Disruption,Power Disruption
+Facility Outage,Facility Outage
+Labor Strike,Labor Strike
+Facility Outage,Facility Outage
+Port Congestion,Port Congestion
+Regulatory Change,Regulatory Change
+Cyber Incident,Cyber Incident
+Power Disruption,Power Disruption
+Labor Strike,Labor Strike
+Transport Disruption,Transport Disruption
+Facility Outage,Facility Outage
+Port Closure,Port Closure
+Supplier Capacity Reduction,Supplier Capacity Reduction
+Cyber Incident,Cyber Incident
+Cyber Incident,Cyber Incident
+Port Congestion,Port Congestion
+Power Disruption,Power Disruption
+Severe Weather,Severe Weather
+Transport Disruption,Transport Disruption
+Severe Weather,Severe Weather
+Port Congestion,Port Congestion

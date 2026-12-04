@@ -1,0 +1,986 @@
+Event ID 1,Event ID 2,City 1,City 2,Similarity,Location Match Status
+EVT00001,EVT00079,Taipei,Taipei,1.0,Same Location
+EVT00001,EVT00107,Taipei,Taipei,1.0,Same Location
+EVT00003,EVT00033,Osaka,Osaka,1.0,Same Location
+EVT00004,EVT00056,Hanoi,Hanoi,1.0,Same Location
+EVT00004,EVT00093,Hanoi,Hanoi,1.0,Same Location
+EVT00004,EVT00141,Hanoi,Hanoi,1.0,Same Location
+EVT00007,EVT00084,Hanoi,Hanoi,1.0,Same Location
+EVT00009,EVT00043,San Jose,San Jose,1.0,Same Location
+EVT00010,EVT00014,Osaka,Osaka,1.0,Same Location
+EVT00010,EVT00049,Osaka,Osaka,1.0,Same Location
+EVT00010,EVT00098,Osaka,Osaka,1.0,Same Location
+EVT00012,EVT00082,San Jose,San Jose,1.0,Same Location
+EVT00012,EVT00109,San Jose,San Jose,1.0,Same Location
+EVT00013,EVT00022,Seoul,Seoul,1.0,Same Location
+EVT00014,EVT00049,Osaka,Osaka,1.0,Same Location
+EVT00014,EVT00098,Osaka,Osaka,1.0,Same Location
+EVT00016,EVT00140,San Jose,San Jose,1.0,Same Location
+EVT00019,EVT00113,Gurugram,Gurugram,1.0,Same Location
+EVT00020,EVT00092,Warsaw,Warsaw,1.0,Same Location
+EVT00021,EVT00057,Pune,Pune,1.0,Same Location
+EVT00025,EVT00058,Bangkok,Bangkok,1.0,Same Location
+EVT00026,EVT00051,Hanoi,Hanoi,1.0,Same Location
+EVT00026,EVT00138,Hanoi,Hanoi,1.0,Same Location
+EVT00028,EVT00076,Taipei,Taipei,1.0,Same Location
+EVT00030,EVT00041,Seoul,Seoul,1.0,Same Location
+EVT00030,EVT00065,Seoul,Seoul,1.0,Same Location
+EVT00030,EVT00137,Seoul,Seoul,1.0,Same Location
+EVT00032,EVT00072,Taipei,Taipei,1.0,Same Location
+EVT00034,EVT00126,Pune,Pune,1.0,Same Location
+EVT00037,EVT00094,Eindhoven,Eindhoven,1.0,Same Location
+EVT00038,EVT00122,Suzhou,Suzhou,1.0,Same Location
+EVT00041,EVT00065,Seoul,Seoul,1.0,Same Location
+EVT00041,EVT00137,Seoul,Seoul,1.0,Same Location
+EVT00044,EVT00132,Bangkok,Bangkok,1.0,Same Location
+EVT00044,EVT00134,Bangkok,Bangkok,1.0,Same Location
+EVT00046,EVT00078,Hanoi,Hanoi,1.0,Same Location
+EVT00047,EVT00053,San Jose,San Jose,1.0,Same Location
+EVT00049,EVT00098,Osaka,Osaka,1.0,Same Location
+EVT00051,EVT00138,Hanoi,Hanoi,1.0,Same Location
+EVT00052,EVT00062,Ho Chi Minh City,Ho Chi Minh City,1.0,Same Location
+EVT00052,EVT00097,Ho Chi Minh City,Ho Chi Minh City,1.0,Same Location
+EVT00056,EVT00093,Hanoi,Hanoi,1.0,Same Location
+EVT00056,EVT00141,Hanoi,Hanoi,1.0,Same Location
+EVT00060,EVT00083,Osaka,Osaka,1.0,Same Location
+EVT00062,EVT00097,Ho Chi Minh City,Ho Chi Minh City,1.0,Same Location
+EVT00064,EVT00128,Taipei,Taipei,1.0,Same Location
+EVT00065,EVT00137,Seoul,Seoul,1.0,Same Location
+EVT00068,EVT00071,Osaka,Osaka,1.0,Same Location
+EVT00068,EVT00106,Osaka,Osaka,1.0,Same Location
+EVT00068,EVT00142,Osaka,Osaka,1.0,Same Location
+EVT00069,EVT00088,Noida,Noida,1.0,Same Location
+EVT00071,EVT00106,Osaka,Osaka,1.0,Same Location
+EVT00071,EVT00142,Osaka,Osaka,1.0,Same Location
+EVT00073,EVT00110,Warsaw,Warsaw,1.0,Same Location
+EVT00079,EVT00107,Taipei,Taipei,1.0,Same Location
+EVT00082,EVT00109,San Jose,San Jose,1.0,Same Location
+EVT00093,EVT00141,Hanoi,Hanoi,1.0,Same Location
+EVT00096,EVT00103,Eindhoven,Eindhoven,1.0,Same Location
+EVT00099,EVT00136,Shanghai,Shanghai,1.0,Same Location
+EVT00101,EVT00108,Bangkok,Bangkok,1.0,Same Location
+EVT00105,EVT00115,Austin,Austin,1.0,Same Location
+EVT00106,EVT00142,Osaka,Osaka,1.0,Same Location
+EVT00117,EVT00129,Dresden,Dresden,1.0,Same Location
+EVT00125,EVT00150,Hanoi,Hanoi,1.0,Same Location
+EVT00132,EVT00134,Bangkok,Bangkok,1.0,Same Location
+EVT00139,EVT00144,San Jose,San Jose,1.0,Same Location
+EVT00001,EVT00030,Taipei,Seoul,0.826,Different Location
+EVT00001,EVT00041,Taipei,Seoul,0.826,Different Location
+EVT00001,EVT00048,Taipei,Dresden,0.815,Different Location
+EVT00001,EVT00065,Taipei,Seoul,0.826,Different Location
+EVT00001,EVT00073,Taipei,Warsaw,0.821,Different Location
+EVT00001,EVT00077,Taipei,Suzhou,0.821,Different Location
+EVT00001,EVT00096,Taipei,Eindhoven,0.831,Different Location
+EVT00001,EVT00100,Taipei,Pune,0.831,Different Location
+EVT00001,EVT00103,Taipei,Eindhoven,0.831,Different Location
+EVT00001,EVT00110,Taipei,Warsaw,0.821,Different Location
+EVT00001,EVT00119,Taipei,Hanoi,0.848,Different Location
+EVT00001,EVT00123,Taipei,Bangkok,0.831,Different Location
+EVT00001,EVT00124,Taipei,Noida,0.815,Different Location
+EVT00001,EVT00135,Taipei,Gurugram,0.821,Different Location
+EVT00001,EVT00137,Taipei,Seoul,0.826,Different Location
+EVT00002,EVT00036,Dresden,Taipei,0.875,Different Location
+EVT00002,EVT00040,Dresden,Eindhoven,0.865,Different Location
+EVT00002,EVT00045,Dresden,Suzhou,0.858,Different Location
+EVT00002,EVT00090,Dresden,Penang,0.841,Different Location
+EVT00002,EVT00125,Dresden,Hanoi,0.877,Different Location
+EVT00002,EVT00146,Dresden,Shanghai,0.841,Different Location
+EVT00002,EVT00150,Dresden,Hanoi,0.877,Different Location
+EVT00003,EVT00005,Osaka,Chennai,0.826,Different Location
+EVT00003,EVT00006,Osaka,Bengaluru,0.826,Different Location
+EVT00003,EVT00007,Osaka,Hanoi,0.804,Different Location
+EVT00003,EVT00034,Osaka,Pune,0.826,Different Location
+EVT00003,EVT00044,Osaka,Bangkok,0.814,Different Location
+EVT00003,EVT00066,Osaka,Taipei,0.791,Different Location
+EVT00003,EVT00084,Osaka,Hanoi,0.804,Different Location
+EVT00003,EVT00087,Osaka,Shanghai,0.791,Different Location
+EVT00003,EVT00126,Osaka,Pune,0.826,Different Location
+EVT00003,EVT00132,Osaka,Bangkok,0.814,Different Location
+EVT00003,EVT00134,Osaka,Bangkok,0.814,Different Location
+EVT00003,EVT00148,Osaka,Gurugram,0.826,Different Location
+EVT00004,EVT00020,Hanoi,Warsaw,0.896,Different Location
+EVT00004,EVT00025,Hanoi,Bangkok,0.903,Different Location
+EVT00004,EVT00037,Hanoi,Eindhoven,0.903,Different Location
+EVT00004,EVT00047,Hanoi,San Jose,0.87,Different Location
+EVT00004,EVT00052,Hanoi,Ho Chi Minh City,0.777,Different Location
+EVT00004,EVT00053,Hanoi,San Jose,0.87,Different Location
+EVT00004,EVT00058,Hanoi,Bangkok,0.903,Different Location
+EVT00004,EVT00062,Hanoi,Ho Chi Minh City,0.777,Different Location
+EVT00004,EVT00064,Hanoi,Taipei,0.912,Different Location
+EVT00004,EVT00092,Hanoi,Warsaw,0.896,Different Location
+EVT00004,EVT00094,Hanoi,Eindhoven,0.903,Different Location
+EVT00004,EVT00097,Hanoi,Ho Chi Minh City,0.777,Different Location
+EVT00004,EVT00128,Hanoi,Taipei,0.912,Different Location
+EVT00005,EVT00006,Chennai,Bengaluru,1.0,Different Location
+EVT00005,EVT00007,Chennai,Hanoi,0.826,Different Location
+EVT00005,EVT00033,Chennai,Osaka,0.826,Different Location
+EVT00005,EVT00034,Chennai,Pune,1.0,Different Location
+EVT00005,EVT00044,Chennai,Bangkok,0.835,Different Location
+EVT00005,EVT00066,Chennai,Taipei,0.812,Different Location
+EVT00005,EVT00084,Chennai,Hanoi,0.826,Different Location
+EVT00005,EVT00087,Chennai,Shanghai,0.812,Different Location
+EVT00005,EVT00126,Chennai,Pune,1.0,Different Location
+EVT00005,EVT00132,Chennai,Bangkok,0.835,Different Location
+EVT00005,EVT00134,Chennai,Bangkok,0.835,Different Location
+EVT00005,EVT00148,Chennai,Gurugram,1.0,Different Location
+EVT00006,EVT00007,Bengaluru,Hanoi,0.826,Different Location
+EVT00006,EVT00033,Bengaluru,Osaka,0.826,Different Location
+EVT00006,EVT00034,Bengaluru,Pune,1.0,Different Location
+EVT00006,EVT00044,Bengaluru,Bangkok,0.835,Different Location
+EVT00006,EVT00066,Bengaluru,Taipei,0.812,Different Location
+EVT00006,EVT00084,Bengaluru,Hanoi,0.826,Different Location
+EVT00006,EVT00087,Bengaluru,Shanghai,0.812,Different Location
+EVT00006,EVT00126,Bengaluru,Pune,1.0,Different Location
+EVT00006,EVT00132,Bengaluru,Bangkok,0.835,Different Location
+EVT00006,EVT00134,Bengaluru,Bangkok,0.835,Different Location
+EVT00006,EVT00148,Bengaluru,Gurugram,1.0,Different Location
+EVT00007,EVT00033,Hanoi,Osaka,0.804,Different Location
+EVT00007,EVT00034,Hanoi,Pune,0.826,Different Location
+EVT00007,EVT00044,Hanoi,Bangkok,0.814,Different Location
+EVT00007,EVT00066,Hanoi,Taipei,0.791,Different Location
+EVT00007,EVT00087,Hanoi,Shanghai,0.791,Different Location
+EVT00007,EVT00126,Hanoi,Pune,0.826,Different Location
+EVT00007,EVT00132,Hanoi,Bangkok,0.814,Different Location
+EVT00007,EVT00134,Hanoi,Bangkok,0.814,Different Location
+EVT00007,EVT00148,Hanoi,Gurugram,0.826,Different Location
+EVT00008,EVT00021,Tijuana,Pune,0.837,Different Location
+EVT00008,EVT00028,Tijuana,Taipei,0.847,Different Location
+EVT00008,EVT00038,Tijuana,Suzhou,0.829,Different Location
+EVT00008,EVT00046,Tijuana,Hanoi,0.849,Different Location
+EVT00008,EVT00054,Tijuana,Gurugram,0.829,Different Location
+EVT00008,EVT00057,Tijuana,Pune,0.837,Different Location
+EVT00008,EVT00060,Tijuana,Osaka,0.845,Different Location
+EVT00008,EVT00076,Tijuana,Taipei,0.847,Different Location
+EVT00008,EVT00078,Tijuana,Hanoi,0.849,Different Location
+EVT00008,EVT00083,Tijuana,Osaka,0.845,Different Location
+EVT00008,EVT00114,Tijuana,Noida,0.824,Different Location
+EVT00008,EVT00118,Tijuana,Austin,0.811,Different Location
+EVT00008,EVT00122,Tijuana,Suzhou,0.829,Different Location
+EVT00008,EVT00145,Tijuana,Eindhoven,0.837,Different Location
+EVT00008,EVT00149,Tijuana,Bengaluru,0.818,Different Location
+EVT00009,EVT00070,San Jose,Hanoi,0.75,Different Location
+EVT00010,EVT00017,Osaka,Suzhou,0.787,Different Location
+EVT00010,EVT00059,Osaka,Taipei,0.815,Different Location
+EVT00010,EVT00067,Osaka,Eindhoven,0.799,Different Location
+EVT00010,EVT00070,Osaka,Hanoi,0.818,Different Location
+EVT00010,EVT00085,Osaka,Pune,0.799,Different Location
+EVT00010,EVT00099,Osaka,Shanghai,0.761,Different Location
+EVT00010,EVT00102,Osaka,Gurugram,0.787,Different Location
+EVT00010,EVT00105,Osaka,Austin,0.761,Different Location
+EVT00010,EVT00115,Osaka,Austin,0.761,Different Location
+EVT00010,EVT00117,Osaka,Dresden,0.78,Different Location
+EVT00010,EVT00129,Osaka,Dresden,0.78,Different Location
+EVT00010,EVT00133,Osaka,Bangkok,0.799,Different Location
+EVT00010,EVT00136,Osaka,Shanghai,0.761,Different Location
+EVT00011,EVT00015,Penang,Osaka,0.865,Different Location
+EVT00011,EVT00016,Penang,San Jose,0.823,Different Location
+EVT00011,EVT00023,Penang,Noida,0.846,Different Location
+EVT00011,EVT00026,Penang,Hanoi,0.869,Different Location
+EVT00011,EVT00051,Penang,Hanoi,0.869,Different Location
+EVT00011,EVT00095,Penang,Pune,0.857,Different Location
+EVT00011,EVT00127,Penang,Gurugram,0.85,Different Location
+EVT00011,EVT00138,Penang,Hanoi,0.869,Different Location
+EVT00011,EVT00140,Penang,San Jose,0.823,Different Location
+EVT00011,EVT00147,Penang,Chennai,0.825,Different Location
+EVT00012,EVT00013,San Jose,Seoul,0.817,Different Location
+EVT00012,EVT00018,San Jose,Tijuana,0.795,Different Location
+EVT00012,EVT00022,San Jose,Seoul,0.817,Different Location
+EVT00012,EVT00024,San Jose,Pune,0.821,Different Location
+EVT00012,EVT00031,San Jose,Tokyo,0.785,Different Location
+EVT00012,EVT00035,San Jose,Bangkok,0.821,Different Location
+EVT00012,EVT00081,San Jose,Bengaluru,0.802,Different Location
+EVT00012,EVT00086,San Jose,Munich,0.785,Different Location
+EVT00012,EVT00091,San Jose,Suzhou,0.813,Different Location
+EVT00012,EVT00121,San Jose,Eindhoven,0.821,Different Location
+EVT00013,EVT00018,Seoul,Tijuana,0.83,Different Location
+EVT00013,EVT00024,Seoul,Pune,0.857,Different Location
+EVT00013,EVT00031,Seoul,Tokyo,0.82,Different Location
+EVT00013,EVT00035,Seoul,Bangkok,0.857,Different Location
+EVT00013,EVT00081,Seoul,Bengaluru,0.837,Different Location
+EVT00013,EVT00082,Seoul,San Jose,0.817,Different Location
+EVT00013,EVT00086,Seoul,Munich,0.82,Different Location
+EVT00013,EVT00091,Seoul,Suzhou,0.849,Different Location
+EVT00013,EVT00109,Seoul,San Jose,0.817,Different Location
+EVT00013,EVT00121,Seoul,Eindhoven,0.857,Different Location
+EVT00014,EVT00017,Osaka,Suzhou,0.787,Different Location
+EVT00014,EVT00059,Osaka,Taipei,0.815,Different Location
+EVT00014,EVT00067,Osaka,Eindhoven,0.799,Different Location
+EVT00014,EVT00070,Osaka,Hanoi,0.818,Different Location
+EVT00014,EVT00085,Osaka,Pune,0.799,Different Location
+EVT00014,EVT00099,Osaka,Shanghai,0.761,Different Location
+EVT00014,EVT00102,Osaka,Gurugram,0.787,Different Location
+EVT00014,EVT00105,Osaka,Austin,0.761,Different Location
+EVT00014,EVT00115,Osaka,Austin,0.761,Different Location
+EVT00014,EVT00117,Osaka,Dresden,0.78,Different Location
+EVT00014,EVT00129,Osaka,Dresden,0.78,Different Location
+EVT00014,EVT00133,Osaka,Bangkok,0.799,Different Location
+EVT00014,EVT00136,Osaka,Shanghai,0.761,Different Location
+EVT00015,EVT00016,Osaka,San Jose,0.853,Different Location
+EVT00015,EVT00023,Osaka,Noida,0.877,Different Location
+EVT00015,EVT00026,Osaka,Hanoi,0.9,Different Location
+EVT00015,EVT00051,Osaka,Hanoi,0.9,Different Location
+EVT00015,EVT00095,Osaka,Pune,0.889,Different Location
+EVT00015,EVT00127,Osaka,Gurugram,0.881,Different Location
+EVT00015,EVT00138,Osaka,Hanoi,0.9,Different Location
+EVT00015,EVT00140,Osaka,San Jose,0.853,Different Location
+EVT00015,EVT00147,Osaka,Chennai,0.856,Different Location
+EVT00016,EVT00023,San Jose,Noida,0.835,Different Location
+EVT00016,EVT00026,San Jose,Hanoi,0.857,Different Location
+EVT00016,EVT00051,San Jose,Hanoi,0.857,Different Location
+EVT00016,EVT00095,San Jose,Pune,0.846,Different Location
+EVT00016,EVT00127,San Jose,Gurugram,0.839,Different Location
+EVT00016,EVT00138,San Jose,Hanoi,0.857,Different Location
+EVT00016,EVT00147,San Jose,Chennai,0.814,Different Location
+EVT00017,EVT00049,Suzhou,Osaka,0.787,Different Location
+EVT00017,EVT00059,Suzhou,Taipei,0.79,Different Location
+EVT00017,EVT00067,Suzhou,Eindhoven,0.775,Different Location
+EVT00017,EVT00070,Suzhou,Hanoi,0.794,Different Location
+EVT00017,EVT00085,Suzhou,Pune,0.775,Different Location
+EVT00017,EVT00098,Suzhou,Osaka,0.787,Different Location
+EVT00017,EVT00102,Suzhou,Gurugram,0.764,Different Location
+EVT00017,EVT00117,Suzhou,Dresden,0.757,Different Location
+EVT00017,EVT00129,Suzhou,Dresden,0.757,Different Location
+EVT00017,EVT00133,Suzhou,Bangkok,0.775,Different Location
+EVT00018,EVT00022,Tijuana,Seoul,0.83,Different Location
+EVT00018,EVT00024,Tijuana,Pune,0.833,Different Location
+EVT00018,EVT00031,Tijuana,Tokyo,0.798,Different Location
+EVT00018,EVT00035,Tijuana,Bangkok,0.833,Different Location
+EVT00018,EVT00081,Tijuana,Bengaluru,0.815,Different Location
+EVT00018,EVT00082,Tijuana,San Jose,0.795,Different Location
+EVT00018,EVT00086,Tijuana,Munich,0.798,Different Location
+EVT00018,EVT00091,Tijuana,Suzhou,0.826,Different Location
+EVT00018,EVT00109,Tijuana,San Jose,0.795,Different Location
+EVT00018,EVT00121,Tijuana,Eindhoven,0.833,Different Location
+EVT00019,EVT00050,Gurugram,Warsaw,0.858,Different Location
+EVT00019,EVT00061,Gurugram,Bengaluru,0.848,Different Location
+EVT00019,EVT00063,Gurugram,Singapore,0.818,Different Location
+EVT00019,EVT00080,Gurugram,Bangkok,0.866,Different Location
+EVT00019,EVT00120,Gurugram,Dresden,0.854,Different Location
+EVT00019,EVT00131,Gurugram,Pune,0.866,Different Location
+EVT00019,EVT00139,Gurugram,San Jose,0.829,Different Location
+EVT00019,EVT00143,Gurugram,Taipei,0.876,Different Location
+EVT00019,EVT00144,Gurugram,San Jose,0.829,Different Location
+EVT00020,EVT00025,Warsaw,Bangkok,0.886,Different Location
+EVT00020,EVT00037,Warsaw,Eindhoven,0.886,Different Location
+EVT00020,EVT00047,Warsaw,San Jose,0.854,Different Location
+EVT00020,EVT00052,Warsaw,Ho Chi Minh City,0.762,Different Location
+EVT00020,EVT00053,Warsaw,San Jose,0.854,Different Location
+EVT00020,EVT00056,Warsaw,Hanoi,0.896,Different Location
+EVT00020,EVT00058,Warsaw,Bangkok,0.886,Different Location
+EVT00020,EVT00062,Warsaw,Ho Chi Minh City,0.762,Different Location
+EVT00020,EVT00064,Warsaw,Taipei,0.895,Different Location
+EVT00020,EVT00093,Warsaw,Hanoi,0.896,Different Location
+EVT00020,EVT00094,Warsaw,Eindhoven,0.886,Different Location
+EVT00020,EVT00097,Warsaw,Ho Chi Minh City,0.762,Different Location
+EVT00020,EVT00128,Warsaw,Taipei,0.895,Different Location
+EVT00020,EVT00141,Warsaw,Hanoi,0.896,Different Location
+EVT00021,EVT00028,Pune,Taipei,0.874,Different Location
+EVT00021,EVT00038,Pune,Suzhou,0.855,Different Location
+EVT00021,EVT00046,Pune,Hanoi,0.876,Different Location
+EVT00021,EVT00054,Pune,Gurugram,0.855,Different Location
+EVT00021,EVT00060,Pune,Osaka,0.872,Different Location
+EVT00021,EVT00076,Pune,Taipei,0.874,Different Location
+EVT00021,EVT00078,Pune,Hanoi,0.876,Different Location
+EVT00021,EVT00083,Pune,Osaka,0.872,Different Location
+EVT00021,EVT00114,Pune,Noida,0.85,Different Location
+EVT00021,EVT00118,Pune,Austin,0.837,Different Location
+EVT00021,EVT00122,Pune,Suzhou,0.855,Different Location
+EVT00021,EVT00145,Pune,Eindhoven,0.863,Different Location
+EVT00021,EVT00149,Pune,Bengaluru,0.844,Different Location
+EVT00022,EVT00024,Seoul,Pune,0.857,Different Location
+EVT00022,EVT00031,Seoul,Tokyo,0.82,Different Location
+EVT00022,EVT00035,Seoul,Bangkok,0.857,Different Location
+EVT00022,EVT00081,Seoul,Bengaluru,0.837,Different Location
+EVT00022,EVT00082,Seoul,San Jose,0.817,Different Location
+EVT00022,EVT00086,Seoul,Munich,0.82,Different Location
+EVT00022,EVT00091,Seoul,Suzhou,0.849,Different Location
+EVT00022,EVT00109,Seoul,San Jose,0.817,Different Location
+EVT00022,EVT00121,Seoul,Eindhoven,0.857,Different Location
+EVT00023,EVT00026,Noida,Hanoi,0.881,Different Location
+EVT00023,EVT00051,Noida,Hanoi,0.881,Different Location
+EVT00023,EVT00095,Noida,Pune,0.869,Different Location
+EVT00023,EVT00127,Noida,Gurugram,0.862,Different Location
+EVT00023,EVT00138,Noida,Hanoi,0.881,Different Location
+EVT00023,EVT00140,Noida,San Jose,0.835,Different Location
+EVT00023,EVT00147,Noida,Chennai,0.837,Different Location
+EVT00024,EVT00031,Pune,Tokyo,0.823,Different Location
+EVT00024,EVT00035,Pune,Bangkok,0.86,Different Location
+EVT00024,EVT00081,Pune,Bengaluru,0.841,Different Location
+EVT00024,EVT00082,Pune,San Jose,0.821,Different Location
+EVT00024,EVT00086,Pune,Munich,0.823,Different Location
+EVT00024,EVT00091,Pune,Suzhou,0.852,Different Location
+EVT00024,EVT00109,Pune,San Jose,0.821,Different Location
+EVT00024,EVT00121,Pune,Eindhoven,0.86,Different Location
+EVT00025,EVT00037,Bangkok,Eindhoven,0.892,Different Location
+EVT00025,EVT00047,Bangkok,San Jose,0.86,Different Location
+EVT00025,EVT00052,Bangkok,Ho Chi Minh City,0.768,Different Location
+EVT00025,EVT00053,Bangkok,San Jose,0.86,Different Location
+EVT00025,EVT00056,Bangkok,Hanoi,0.903,Different Location
+EVT00025,EVT00062,Bangkok,Ho Chi Minh City,0.768,Different Location
+EVT00025,EVT00064,Bangkok,Taipei,0.901,Different Location
+EVT00025,EVT00092,Bangkok,Warsaw,0.886,Different Location
+EVT00025,EVT00093,Bangkok,Hanoi,0.903,Different Location
+EVT00025,EVT00094,Bangkok,Eindhoven,0.892,Different Location
+EVT00025,EVT00097,Bangkok,Ho Chi Minh City,0.768,Different Location
+EVT00025,EVT00128,Bangkok,Taipei,0.901,Different Location
+EVT00025,EVT00141,Bangkok,Hanoi,0.903,Different Location
+EVT00026,EVT00095,Hanoi,Pune,0.892,Different Location
+EVT00026,EVT00127,Hanoi,Gurugram,0.885,Different Location
+EVT00026,EVT00140,Hanoi,San Jose,0.857,Different Location
+EVT00026,EVT00147,Hanoi,Chennai,0.859,Different Location
+EVT00027,EVT00029,Penang,Bengaluru,0.773,Different Location
+EVT00027,EVT00032,Penang,Taipei,0.808,Different Location
+EVT00027,EVT00039,Penang,Pune,0.795,Different Location
+EVT00027,EVT00055,Penang,Tijuana,0.764,Different Location
+EVT00027,EVT00068,Penang,Osaka,0.805,Different Location
+EVT00027,EVT00069,Penang,Noida,0.78,Different Location
+EVT00027,EVT00071,Penang,Osaka,0.805,Different Location
+EVT00027,EVT00072,Penang,Taipei,0.808,Different Location
+EVT00027,EVT00075,Penang,Tokyo,0.753,Different Location
+EVT00027,EVT00088,Penang,Noida,0.78,Different Location
+EVT00027,EVT00101,Penang,Bangkok,0.795,Different Location
+EVT00027,EVT00104,Penang,Chennai,0.753,Different Location
+EVT00027,EVT00106,Penang,Osaka,0.805,Different Location
+EVT00027,EVT00108,Penang,Bangkok,0.795,Different Location
+EVT00027,EVT00111,Penang,Seoul,0.79,Different Location
+EVT00027,EVT00112,Penang,Munich,0.753,Different Location
+EVT00027,EVT00130,Penang,Warsaw,0.785,Different Location
+EVT00027,EVT00142,Penang,Osaka,0.805,Different Location
+EVT00028,EVT00038,Taipei,Suzhou,0.866,Different Location
+EVT00028,EVT00046,Taipei,Hanoi,0.887,Different Location
+EVT00028,EVT00054,Taipei,Gurugram,0.866,Different Location
+EVT00028,EVT00057,Taipei,Pune,0.874,Different Location
+EVT00028,EVT00060,Taipei,Osaka,0.883,Different Location
+EVT00028,EVT00078,Taipei,Hanoi,0.887,Different Location
+EVT00028,EVT00083,Taipei,Osaka,0.883,Different Location
+EVT00028,EVT00114,Taipei,Noida,0.861,Different Location
+EVT00028,EVT00118,Taipei,Austin,0.847,Different Location
+EVT00028,EVT00122,Taipei,Suzhou,0.866,Different Location
+EVT00028,EVT00145,Taipei,Eindhoven,0.874,Different Location
+EVT00028,EVT00149,Taipei,Bengaluru,0.855,Different Location
+EVT00029,EVT00032,Bengaluru,Taipei,0.817,Different Location
+EVT00029,EVT00039,Bengaluru,Pune,0.804,Different Location
+EVT00029,EVT00055,Bengaluru,Tijuana,0.773,Different Location
+EVT00029,EVT00068,Bengaluru,Osaka,0.814,Different Location
+EVT00029,EVT00069,Bengaluru,Noida,0.788,Different Location
+EVT00029,EVT00071,Bengaluru,Osaka,0.814,Different Location
+EVT00029,EVT00072,Bengaluru,Taipei,0.817,Different Location
+EVT00029,EVT00075,Bengaluru,Tokyo,0.761,Different Location
+EVT00029,EVT00088,Bengaluru,Noida,0.788,Different Location
+EVT00029,EVT00101,Bengaluru,Bangkok,0.804,Different Location
+EVT00029,EVT00104,Bengaluru,Chennai,0.761,Different Location
+EVT00029,EVT00106,Bengaluru,Osaka,0.814,Different Location
+EVT00029,EVT00108,Bengaluru,Bangkok,0.804,Different Location
+EVT00029,EVT00111,Bengaluru,Seoul,0.799,Different Location
+EVT00029,EVT00112,Bengaluru,Munich,0.761,Different Location
+EVT00029,EVT00130,Bengaluru,Warsaw,0.794,Different Location
+EVT00029,EVT00142,Bengaluru,Osaka,0.814,Different Location
+EVT00030,EVT00048,Seoul,Dresden,0.796,Different Location
+EVT00030,EVT00073,Seoul,Warsaw,0.802,Different Location
+EVT00030,EVT00077,Seoul,Suzhou,0.802,Different Location
+EVT00030,EVT00079,Seoul,Taipei,0.826,Different Location
+EVT00030,EVT00096,Seoul,Eindhoven,0.812,Different Location
+EVT00030,EVT00100,Seoul,Pune,0.812,Different Location
+EVT00030,EVT00103,Seoul,Eindhoven,0.812,Different Location
+EVT00030,EVT00107,Seoul,Taipei,0.826,Different Location
+EVT00030,EVT00110,Seoul,Warsaw,0.802,Different Location
+EVT00030,EVT00119,Seoul,Hanoi,0.829,Different Location
+EVT00030,EVT00123,Seoul,Bangkok,0.812,Different Location
+EVT00030,EVT00124,Seoul,Noida,0.796,Different Location
+EVT00030,EVT00135,Seoul,Gurugram,0.802,Different Location
+EVT00031,EVT00035,Tokyo,Bangkok,0.823,Different Location
+EVT00031,EVT00081,Tokyo,Bengaluru,0.805,Different Location
+EVT00031,EVT00082,Tokyo,San Jose,0.785,Different Location
+EVT00031,EVT00086,Tokyo,Munich,0.788,Different Location
+EVT00031,EVT00091,Tokyo,Suzhou,0.816,Different Location
+EVT00031,EVT00109,Tokyo,San Jose,0.785,Different Location
+EVT00031,EVT00121,Tokyo,Eindhoven,0.823,Different Location
+EVT00032,EVT00039,Taipei,Pune,0.84,Different Location
+EVT00032,EVT00055,Taipei,Tijuana,0.808,Different Location
+EVT00032,EVT00068,Taipei,Osaka,0.851,Different Location
+EVT00032,EVT00069,Taipei,Noida,0.824,Different Location
+EVT00032,EVT00071,Taipei,Osaka,0.851,Different Location
+EVT00032,EVT00075,Taipei,Tokyo,0.796,Different Location
+EVT00032,EVT00088,Taipei,Noida,0.824,Different Location
+EVT00032,EVT00101,Taipei,Bangkok,0.84,Different Location
+EVT00032,EVT00104,Taipei,Chennai,0.796,Different Location
+EVT00032,EVT00106,Taipei,Osaka,0.851,Different Location
+EVT00032,EVT00108,Taipei,Bangkok,0.84,Different Location
+EVT00032,EVT00111,Taipei,Seoul,0.835,Different Location
+EVT00032,EVT00112,Taipei,Munich,0.796,Different Location
+EVT00032,EVT00130,Taipei,Warsaw,0.83,Different Location
+EVT00032,EVT00142,Taipei,Osaka,0.851,Different Location
+EVT00033,EVT00034,Osaka,Pune,0.826,Different Location
+EVT00033,EVT00044,Osaka,Bangkok,0.814,Different Location
+EVT00033,EVT00066,Osaka,Taipei,0.791,Different Location
+EVT00033,EVT00084,Osaka,Hanoi,0.804,Different Location
+EVT00033,EVT00087,Osaka,Shanghai,0.791,Different Location
+EVT00033,EVT00126,Osaka,Pune,0.826,Different Location
+EVT00033,EVT00132,Osaka,Bangkok,0.814,Different Location
+EVT00033,EVT00134,Osaka,Bangkok,0.814,Different Location
+EVT00033,EVT00148,Osaka,Gurugram,0.826,Different Location
+EVT00034,EVT00044,Pune,Bangkok,0.835,Different Location
+EVT00034,EVT00066,Pune,Taipei,0.812,Different Location
+EVT00034,EVT00084,Pune,Hanoi,0.826,Different Location
+EVT00034,EVT00087,Pune,Shanghai,0.812,Different Location
+EVT00034,EVT00132,Pune,Bangkok,0.835,Different Location
+EVT00034,EVT00134,Pune,Bangkok,0.835,Different Location
+EVT00034,EVT00148,Pune,Gurugram,1.0,Different Location
+EVT00035,EVT00081,Bangkok,Bengaluru,0.841,Different Location
+EVT00035,EVT00082,Bangkok,San Jose,0.821,Different Location
+EVT00035,EVT00086,Bangkok,Munich,0.823,Different Location
+EVT00035,EVT00091,Bangkok,Suzhou,0.852,Different Location
+EVT00035,EVT00109,Bangkok,San Jose,0.821,Different Location
+EVT00035,EVT00121,Bangkok,Eindhoven,0.86,Different Location
+EVT00036,EVT00040,Taipei,Eindhoven,0.887,Different Location
+EVT00036,EVT00045,Taipei,Suzhou,0.879,Different Location
+EVT00036,EVT00090,Taipei,Penang,0.862,Different Location
+EVT00036,EVT00125,Taipei,Hanoi,0.899,Different Location
+EVT00036,EVT00146,Taipei,Shanghai,0.862,Different Location
+EVT00036,EVT00150,Taipei,Hanoi,0.899,Different Location
+EVT00037,EVT00047,Eindhoven,San Jose,0.86,Different Location
+EVT00037,EVT00052,Eindhoven,Ho Chi Minh City,0.768,Different Location
+EVT00037,EVT00053,Eindhoven,San Jose,0.86,Different Location
+EVT00037,EVT00056,Eindhoven,Hanoi,0.903,Different Location
+EVT00037,EVT00058,Eindhoven,Bangkok,0.892,Different Location
+EVT00037,EVT00062,Eindhoven,Ho Chi Minh City,0.768,Different Location
+EVT00037,EVT00064,Eindhoven,Taipei,0.901,Different Location
+EVT00037,EVT00092,Eindhoven,Warsaw,0.886,Different Location
+EVT00037,EVT00093,Eindhoven,Hanoi,0.903,Different Location
+EVT00037,EVT00097,Eindhoven,Ho Chi Minh City,0.768,Different Location
+EVT00037,EVT00128,Eindhoven,Taipei,0.901,Different Location
+EVT00037,EVT00141,Eindhoven,Hanoi,0.903,Different Location
+EVT00038,EVT00046,Suzhou,Hanoi,0.868,Different Location
+EVT00038,EVT00054,Suzhou,Gurugram,0.847,Different Location
+EVT00038,EVT00057,Suzhou,Pune,0.855,Different Location
+EVT00038,EVT00060,Suzhou,Osaka,0.864,Different Location
+EVT00038,EVT00076,Suzhou,Taipei,0.866,Different Location
+EVT00038,EVT00078,Suzhou,Hanoi,0.868,Different Location
+EVT00038,EVT00083,Suzhou,Osaka,0.864,Different Location
+EVT00038,EVT00114,Suzhou,Noida,0.842,Different Location
+EVT00038,EVT00118,Suzhou,Austin,0.829,Different Location
+EVT00038,EVT00145,Suzhou,Eindhoven,0.855,Different Location
+EVT00038,EVT00149,Suzhou,Bengaluru,0.836,Different Location
+EVT00039,EVT00055,Pune,Tijuana,0.795,Different Location
+EVT00039,EVT00068,Pune,Osaka,0.837,Different Location
+EVT00039,EVT00069,Pune,Noida,0.811,Different Location
+EVT00039,EVT00071,Pune,Osaka,0.837,Different Location
+EVT00039,EVT00072,Pune,Taipei,0.84,Different Location
+EVT00039,EVT00075,Pune,Tokyo,0.783,Different Location
+EVT00039,EVT00088,Pune,Noida,0.811,Different Location
+EVT00039,EVT00101,Pune,Bangkok,0.826,Different Location
+EVT00039,EVT00104,Pune,Chennai,0.783,Different Location
+EVT00039,EVT00106,Pune,Osaka,0.837,Different Location
+EVT00039,EVT00108,Pune,Bangkok,0.826,Different Location
+EVT00039,EVT00111,Pune,Seoul,0.822,Different Location
+EVT00039,EVT00112,Pune,Munich,0.783,Different Location
+EVT00039,EVT00130,Pune,Warsaw,0.817,Different Location
+EVT00039,EVT00142,Pune,Osaka,0.837,Different Location
+EVT00040,EVT00045,Eindhoven,Suzhou,0.869,Different Location
+EVT00040,EVT00090,Eindhoven,Penang,0.852,Different Location
+EVT00040,EVT00125,Eindhoven,Hanoi,0.889,Different Location
+EVT00040,EVT00146,Eindhoven,Shanghai,0.852,Different Location
+EVT00040,EVT00150,Eindhoven,Hanoi,0.889,Different Location
+EVT00041,EVT00048,Seoul,Dresden,0.796,Different Location
+EVT00041,EVT00073,Seoul,Warsaw,0.802,Different Location
+EVT00041,EVT00077,Seoul,Suzhou,0.802,Different Location
+EVT00041,EVT00079,Seoul,Taipei,0.826,Different Location
+EVT00041,EVT00096,Seoul,Eindhoven,0.812,Different Location
+EVT00041,EVT00100,Seoul,Pune,0.812,Different Location
+EVT00041,EVT00103,Seoul,Eindhoven,0.812,Different Location
+EVT00041,EVT00107,Seoul,Taipei,0.826,Different Location
+EVT00041,EVT00110,Seoul,Warsaw,0.802,Different Location
+EVT00041,EVT00119,Seoul,Hanoi,0.829,Different Location
+EVT00041,EVT00123,Seoul,Bangkok,0.812,Different Location
+EVT00041,EVT00124,Seoul,Noida,0.796,Different Location
+EVT00041,EVT00135,Seoul,Gurugram,0.802,Different Location
+EVT00043,EVT00070,San Jose,Hanoi,0.75,Different Location
+EVT00044,EVT00066,Bangkok,Taipei,0.8,Different Location
+EVT00044,EVT00084,Bangkok,Hanoi,0.814,Different Location
+EVT00044,EVT00087,Bangkok,Shanghai,0.8,Different Location
+EVT00044,EVT00126,Bangkok,Pune,0.835,Different Location
+EVT00044,EVT00148,Bangkok,Gurugram,0.835,Different Location
+EVT00045,EVT00090,Suzhou,Penang,0.845,Different Location
+EVT00045,EVT00125,Suzhou,Hanoi,0.881,Different Location
+EVT00045,EVT00146,Suzhou,Shanghai,0.845,Different Location
+EVT00045,EVT00150,Suzhou,Hanoi,0.881,Different Location
+EVT00046,EVT00054,Hanoi,Gurugram,0.868,Different Location
+EVT00046,EVT00057,Hanoi,Pune,0.876,Different Location
+EVT00046,EVT00060,Hanoi,Osaka,0.885,Different Location
+EVT00046,EVT00076,Hanoi,Taipei,0.887,Different Location
+EVT00046,EVT00083,Hanoi,Osaka,0.885,Different Location
+EVT00046,EVT00114,Hanoi,Noida,0.863,Different Location
+EVT00046,EVT00118,Hanoi,Austin,0.849,Different Location
+EVT00046,EVT00122,Hanoi,Suzhou,0.868,Different Location
+EVT00046,EVT00145,Hanoi,Eindhoven,0.876,Different Location
+EVT00046,EVT00149,Hanoi,Bengaluru,0.857,Different Location
+EVT00047,EVT00056,San Jose,Hanoi,0.87,Different Location
+EVT00047,EVT00058,San Jose,Bangkok,0.86,Different Location
+EVT00047,EVT00064,San Jose,Taipei,0.869,Different Location
+EVT00047,EVT00092,San Jose,Warsaw,0.854,Different Location
+EVT00047,EVT00093,San Jose,Hanoi,0.87,Different Location
+EVT00047,EVT00094,San Jose,Eindhoven,0.86,Different Location
+EVT00047,EVT00128,San Jose,Taipei,0.869,Different Location
+EVT00047,EVT00141,San Jose,Hanoi,0.87,Different Location
+EVT00048,EVT00065,Dresden,Seoul,0.796,Different Location
+EVT00048,EVT00073,Dresden,Warsaw,0.791,Different Location
+EVT00048,EVT00077,Dresden,Suzhou,0.791,Different Location
+EVT00048,EVT00079,Dresden,Taipei,0.815,Different Location
+EVT00048,EVT00096,Dresden,Eindhoven,0.801,Different Location
+EVT00048,EVT00100,Dresden,Pune,0.801,Different Location
+EVT00048,EVT00103,Dresden,Eindhoven,0.801,Different Location
+EVT00048,EVT00107,Dresden,Taipei,0.815,Different Location
+EVT00048,EVT00110,Dresden,Warsaw,0.791,Different Location
+EVT00048,EVT00119,Dresden,Hanoi,0.817,Different Location
+EVT00048,EVT00123,Dresden,Bangkok,0.801,Different Location
+EVT00048,EVT00124,Dresden,Noida,0.785,Different Location
+EVT00048,EVT00135,Dresden,Gurugram,0.791,Different Location
+EVT00048,EVT00137,Dresden,Seoul,0.796,Different Location
+EVT00049,EVT00059,Osaka,Taipei,0.815,Different Location
+EVT00049,EVT00067,Osaka,Eindhoven,0.799,Different Location
+EVT00049,EVT00070,Osaka,Hanoi,0.818,Different Location
+EVT00049,EVT00085,Osaka,Pune,0.799,Different Location
+EVT00049,EVT00099,Osaka,Shanghai,0.761,Different Location
+EVT00049,EVT00102,Osaka,Gurugram,0.787,Different Location
+EVT00049,EVT00105,Osaka,Austin,0.761,Different Location
+EVT00049,EVT00115,Osaka,Austin,0.761,Different Location
+EVT00049,EVT00117,Osaka,Dresden,0.78,Different Location
+EVT00049,EVT00129,Osaka,Dresden,0.78,Different Location
+EVT00049,EVT00133,Osaka,Bangkok,0.799,Different Location
+EVT00049,EVT00136,Osaka,Shanghai,0.761,Different Location
+EVT00050,EVT00061,Warsaw,Bengaluru,0.848,Different Location
+EVT00050,EVT00063,Warsaw,Singapore,0.818,Different Location
+EVT00050,EVT00080,Warsaw,Bangkok,0.866,Different Location
+EVT00050,EVT00113,Warsaw,Gurugram,0.858,Different Location
+EVT00050,EVT00120,Warsaw,Dresden,0.854,Different Location
+EVT00050,EVT00131,Warsaw,Pune,0.866,Different Location
+EVT00050,EVT00139,Warsaw,San Jose,0.829,Different Location
+EVT00050,EVT00143,Warsaw,Taipei,0.876,Different Location
+EVT00050,EVT00144,Warsaw,San Jose,0.829,Different Location
+EVT00051,EVT00095,Hanoi,Pune,0.892,Different Location
+EVT00051,EVT00127,Hanoi,Gurugram,0.885,Different Location
+EVT00051,EVT00140,Hanoi,San Jose,0.857,Different Location
+EVT00051,EVT00147,Hanoi,Chennai,0.859,Different Location
+EVT00052,EVT00056,Ho Chi Minh City,Hanoi,0.777,Different Location
+EVT00052,EVT00058,Ho Chi Minh City,Bangkok,0.768,Different Location
+EVT00052,EVT00064,Ho Chi Minh City,Taipei,0.776,Different Location
+EVT00052,EVT00092,Ho Chi Minh City,Warsaw,0.762,Different Location
+EVT00052,EVT00093,Ho Chi Minh City,Hanoi,0.777,Different Location
+EVT00052,EVT00094,Ho Chi Minh City,Eindhoven,0.768,Different Location
+EVT00052,EVT00128,Ho Chi Minh City,Taipei,0.776,Different Location
+EVT00052,EVT00141,Ho Chi Minh City,Hanoi,0.777,Different Location
+EVT00053,EVT00056,San Jose,Hanoi,0.87,Different Location
+EVT00053,EVT00058,San Jose,Bangkok,0.86,Different Location
+EVT00053,EVT00064,San Jose,Taipei,0.869,Different Location
+EVT00053,EVT00092,San Jose,Warsaw,0.854,Different Location
+EVT00053,EVT00093,San Jose,Hanoi,0.87,Different Location
+EVT00053,EVT00094,San Jose,Eindhoven,0.86,Different Location
+EVT00053,EVT00128,San Jose,Taipei,0.869,Different Location
+EVT00053,EVT00141,San Jose,Hanoi,0.87,Different Location
+EVT00054,EVT00057,Gurugram,Pune,0.855,Different Location
+EVT00054,EVT00060,Gurugram,Osaka,0.864,Different Location
+EVT00054,EVT00076,Gurugram,Taipei,0.866,Different Location
+EVT00054,EVT00078,Gurugram,Hanoi,0.868,Different Location
+EVT00054,EVT00083,Gurugram,Osaka,0.864,Different Location
+EVT00054,EVT00114,Gurugram,Noida,0.842,Different Location
+EVT00054,EVT00118,Gurugram,Austin,0.829,Different Location
+EVT00054,EVT00122,Gurugram,Suzhou,0.847,Different Location
+EVT00054,EVT00145,Gurugram,Eindhoven,0.855,Different Location
+EVT00054,EVT00149,Gurugram,Bengaluru,0.836,Different Location
+EVT00055,EVT00068,Tijuana,Osaka,0.805,Different Location
+EVT00055,EVT00069,Tijuana,Noida,0.78,Different Location
+EVT00055,EVT00071,Tijuana,Osaka,0.805,Different Location
+EVT00055,EVT00072,Tijuana,Taipei,0.808,Different Location
+EVT00055,EVT00075,Tijuana,Tokyo,0.753,Different Location
+EVT00055,EVT00088,Tijuana,Noida,0.78,Different Location
+EVT00055,EVT00101,Tijuana,Bangkok,0.795,Different Location
+EVT00055,EVT00104,Tijuana,Chennai,0.753,Different Location
+EVT00055,EVT00106,Tijuana,Osaka,0.805,Different Location
+EVT00055,EVT00108,Tijuana,Bangkok,0.795,Different Location
+EVT00055,EVT00111,Tijuana,Seoul,0.79,Different Location
+EVT00055,EVT00112,Tijuana,Munich,0.753,Different Location
+EVT00055,EVT00130,Tijuana,Warsaw,0.785,Different Location
+EVT00055,EVT00142,Tijuana,Osaka,0.805,Different Location
+EVT00056,EVT00058,Hanoi,Bangkok,0.903,Different Location
+EVT00056,EVT00062,Hanoi,Ho Chi Minh City,0.777,Different Location
+EVT00056,EVT00064,Hanoi,Taipei,0.912,Different Location
+EVT00056,EVT00092,Hanoi,Warsaw,0.896,Different Location
+EVT00056,EVT00094,Hanoi,Eindhoven,0.903,Different Location
+EVT00056,EVT00097,Hanoi,Ho Chi Minh City,0.777,Different Location
+EVT00056,EVT00128,Hanoi,Taipei,0.912,Different Location
+EVT00057,EVT00060,Pune,Osaka,0.872,Different Location
+EVT00057,EVT00076,Pune,Taipei,0.874,Different Location
+EVT00057,EVT00078,Pune,Hanoi,0.876,Different Location
+EVT00057,EVT00083,Pune,Osaka,0.872,Different Location
+EVT00057,EVT00114,Pune,Noida,0.85,Different Location
+EVT00057,EVT00118,Pune,Austin,0.837,Different Location
+EVT00057,EVT00122,Pune,Suzhou,0.855,Different Location
+EVT00057,EVT00145,Pune,Eindhoven,0.863,Different Location
+EVT00057,EVT00149,Pune,Bengaluru,0.844,Different Location
+EVT00058,EVT00062,Bangkok,Ho Chi Minh City,0.768,Different Location
+EVT00058,EVT00064,Bangkok,Taipei,0.901,Different Location
+EVT00058,EVT00092,Bangkok,Warsaw,0.886,Different Location
+EVT00058,EVT00093,Bangkok,Hanoi,0.903,Different Location
+EVT00058,EVT00094,Bangkok,Eindhoven,0.892,Different Location
+EVT00058,EVT00097,Bangkok,Ho Chi Minh City,0.768,Different Location
+EVT00058,EVT00128,Bangkok,Taipei,0.901,Different Location
+EVT00058,EVT00141,Bangkok,Hanoi,0.903,Different Location
+EVT00059,EVT00067,Taipei,Eindhoven,0.802,Different Location
+EVT00059,EVT00070,Taipei,Hanoi,0.821,Different Location
+EVT00059,EVT00085,Taipei,Pune,0.802,Different Location
+EVT00059,EVT00098,Taipei,Osaka,0.815,Different Location
+EVT00059,EVT00099,Taipei,Shanghai,0.764,Different Location
+EVT00059,EVT00102,Taipei,Gurugram,0.79,Different Location
+EVT00059,EVT00105,Taipei,Austin,0.764,Different Location
+EVT00059,EVT00115,Taipei,Austin,0.764,Different Location
+EVT00059,EVT00117,Taipei,Dresden,0.783,Different Location
+EVT00059,EVT00129,Taipei,Dresden,0.783,Different Location
+EVT00059,EVT00133,Taipei,Bangkok,0.802,Different Location
+EVT00059,EVT00136,Taipei,Shanghai,0.764,Different Location
+EVT00060,EVT00076,Osaka,Taipei,0.883,Different Location
+EVT00060,EVT00078,Osaka,Hanoi,0.885,Different Location
+EVT00060,EVT00114,Osaka,Noida,0.859,Different Location
+EVT00060,EVT00118,Osaka,Austin,0.845,Different Location
+EVT00060,EVT00122,Osaka,Suzhou,0.864,Different Location
+EVT00060,EVT00145,Osaka,Eindhoven,0.872,Different Location
+EVT00060,EVT00149,Osaka,Bengaluru,0.853,Different Location
+EVT00061,EVT00063,Bengaluru,Singapore,0.808,Different Location
+EVT00061,EVT00080,Bengaluru,Bangkok,0.855,Different Location
+EVT00061,EVT00113,Bengaluru,Gurugram,0.848,Different Location
+EVT00061,EVT00120,Bengaluru,Dresden,0.843,Different Location
+EVT00061,EVT00131,Bengaluru,Pune,0.855,Different Location
+EVT00061,EVT00139,Bengaluru,San Jose,0.819,Different Location
+EVT00061,EVT00143,Bengaluru,Taipei,0.865,Different Location
+EVT00061,EVT00144,Bengaluru,San Jose,0.819,Different Location
+EVT00062,EVT00064,Ho Chi Minh City,Taipei,0.776,Different Location
+EVT00062,EVT00092,Ho Chi Minh City,Warsaw,0.762,Different Location
+EVT00062,EVT00093,Ho Chi Minh City,Hanoi,0.777,Different Location
+EVT00062,EVT00094,Ho Chi Minh City,Eindhoven,0.768,Different Location
+EVT00062,EVT00128,Ho Chi Minh City,Taipei,0.776,Different Location
+EVT00062,EVT00141,Ho Chi Minh City,Hanoi,0.777,Different Location
+EVT00063,EVT00080,Singapore,Bangkok,0.825,Different Location
+EVT00063,EVT00113,Singapore,Gurugram,0.818,Different Location
+EVT00063,EVT00120,Singapore,Dresden,0.814,Different Location
+EVT00063,EVT00131,Singapore,Pune,0.825,Different Location
+EVT00063,EVT00139,Singapore,San Jose,0.79,Different Location
+EVT00063,EVT00143,Singapore,Taipei,0.835,Different Location
+EVT00063,EVT00144,Singapore,San Jose,0.79,Different Location
+EVT00064,EVT00092,Taipei,Warsaw,0.895,Different Location
+EVT00064,EVT00093,Taipei,Hanoi,0.912,Different Location
+EVT00064,EVT00094,Taipei,Eindhoven,0.901,Different Location
+EVT00064,EVT00097,Taipei,Ho Chi Minh City,0.776,Different Location
+EVT00064,EVT00141,Taipei,Hanoi,0.912,Different Location
+EVT00065,EVT00073,Seoul,Warsaw,0.802,Different Location
+EVT00065,EVT00077,Seoul,Suzhou,0.802,Different Location
+EVT00065,EVT00079,Seoul,Taipei,0.826,Different Location
+EVT00065,EVT00096,Seoul,Eindhoven,0.812,Different Location
+EVT00065,EVT00100,Seoul,Pune,0.812,Different Location
+EVT00065,EVT00103,Seoul,Eindhoven,0.812,Different Location
+EVT00065,EVT00107,Seoul,Taipei,0.826,Different Location
+EVT00065,EVT00110,Seoul,Warsaw,0.802,Different Location
+EVT00065,EVT00119,Seoul,Hanoi,0.829,Different Location
+EVT00065,EVT00123,Seoul,Bangkok,0.812,Different Location
+EVT00065,EVT00124,Seoul,Noida,0.796,Different Location
+EVT00065,EVT00135,Seoul,Gurugram,0.802,Different Location
+EVT00066,EVT00084,Taipei,Hanoi,0.791,Different Location
+EVT00066,EVT00087,Taipei,Shanghai,0.778,Different Location
+EVT00066,EVT00126,Taipei,Pune,0.812,Different Location
+EVT00066,EVT00132,Taipei,Bangkok,0.8,Different Location
+EVT00066,EVT00134,Taipei,Bangkok,0.8,Different Location
+EVT00066,EVT00148,Taipei,Gurugram,0.812,Different Location
+EVT00067,EVT00070,Eindhoven,Hanoi,0.805,Different Location
+EVT00067,EVT00085,Eindhoven,Pune,0.786,Different Location
+EVT00067,EVT00098,Eindhoven,Osaka,0.799,Different Location
+EVT00067,EVT00102,Eindhoven,Gurugram,0.775,Different Location
+EVT00067,EVT00117,Eindhoven,Dresden,0.768,Different Location
+EVT00067,EVT00129,Eindhoven,Dresden,0.768,Different Location
+EVT00067,EVT00133,Eindhoven,Bangkok,0.786,Different Location
+EVT00068,EVT00069,Osaka,Noida,0.821,Different Location
+EVT00068,EVT00072,Osaka,Taipei,0.851,Different Location
+EVT00068,EVT00075,Osaka,Tokyo,0.793,Different Location
+EVT00068,EVT00088,Osaka,Noida,0.821,Different Location
+EVT00068,EVT00101,Osaka,Bangkok,0.837,Different Location
+EVT00068,EVT00104,Osaka,Chennai,0.793,Different Location
+EVT00068,EVT00108,Osaka,Bangkok,0.837,Different Location
+EVT00068,EVT00111,Osaka,Seoul,0.832,Different Location
+EVT00068,EVT00112,Osaka,Munich,0.793,Different Location
+EVT00068,EVT00130,Osaka,Warsaw,0.827,Different Location
+EVT00069,EVT00071,Noida,Osaka,0.821,Different Location
+EVT00069,EVT00072,Noida,Taipei,0.824,Different Location
+EVT00069,EVT00075,Noida,Tokyo,0.768,Different Location
+EVT00069,EVT00101,Noida,Bangkok,0.811,Different Location
+EVT00069,EVT00104,Noida,Chennai,0.768,Different Location
+EVT00069,EVT00106,Noida,Osaka,0.821,Different Location
+EVT00069,EVT00108,Noida,Bangkok,0.811,Different Location
+EVT00069,EVT00111,Noida,Seoul,0.806,Different Location
+EVT00069,EVT00112,Noida,Munich,0.768,Different Location
+EVT00069,EVT00130,Noida,Warsaw,0.801,Different Location
+EVT00069,EVT00142,Noida,Osaka,0.821,Different Location
+EVT00070,EVT00085,Hanoi,Pune,0.805,Different Location
+EVT00070,EVT00098,Hanoi,Osaka,0.818,Different Location
+EVT00070,EVT00099,Hanoi,Shanghai,0.767,Different Location
+EVT00070,EVT00102,Hanoi,Gurugram,0.794,Different Location
+EVT00070,EVT00105,Hanoi,Austin,0.767,Different Location
+EVT00070,EVT00115,Hanoi,Austin,0.767,Different Location
+EVT00070,EVT00117,Hanoi,Dresden,0.786,Different Location
+EVT00070,EVT00129,Hanoi,Dresden,0.786,Different Location
+EVT00070,EVT00133,Hanoi,Bangkok,0.805,Different Location
+EVT00070,EVT00136,Hanoi,Shanghai,0.767,Different Location
+EVT00071,EVT00072,Osaka,Taipei,0.851,Different Location
+EVT00071,EVT00075,Osaka,Tokyo,0.793,Different Location
+EVT00071,EVT00088,Osaka,Noida,0.821,Different Location
+EVT00071,EVT00101,Osaka,Bangkok,0.837,Different Location
+EVT00071,EVT00104,Osaka,Chennai,0.793,Different Location
+EVT00071,EVT00108,Osaka,Bangkok,0.837,Different Location
+EVT00071,EVT00111,Osaka,Seoul,0.832,Different Location
+EVT00071,EVT00112,Osaka,Munich,0.793,Different Location
+EVT00071,EVT00130,Osaka,Warsaw,0.827,Different Location
+EVT00072,EVT00075,Taipei,Tokyo,0.796,Different Location
+EVT00072,EVT00088,Taipei,Noida,0.824,Different Location
+EVT00072,EVT00101,Taipei,Bangkok,0.84,Different Location
+EVT00072,EVT00104,Taipei,Chennai,0.796,Different Location
+EVT00072,EVT00106,Taipei,Osaka,0.851,Different Location
+EVT00072,EVT00108,Taipei,Bangkok,0.84,Different Location
+EVT00072,EVT00111,Taipei,Seoul,0.835,Different Location
+EVT00072,EVT00112,Taipei,Munich,0.796,Different Location
+EVT00072,EVT00130,Taipei,Warsaw,0.83,Different Location
+EVT00072,EVT00142,Taipei,Osaka,0.851,Different Location
+EVT00073,EVT00077,Warsaw,Suzhou,0.797,Different Location
+EVT00073,EVT00079,Warsaw,Taipei,0.821,Different Location
+EVT00073,EVT00096,Warsaw,Eindhoven,0.807,Different Location
+EVT00073,EVT00100,Warsaw,Pune,0.807,Different Location
+EVT00073,EVT00103,Warsaw,Eindhoven,0.807,Different Location
+EVT00073,EVT00107,Warsaw,Taipei,0.821,Different Location
+EVT00073,EVT00119,Warsaw,Hanoi,0.824,Different Location
+EVT00073,EVT00123,Warsaw,Bangkok,0.807,Different Location
+EVT00073,EVT00124,Warsaw,Noida,0.791,Different Location
+EVT00073,EVT00135,Warsaw,Gurugram,0.797,Different Location
+EVT00073,EVT00137,Warsaw,Seoul,0.802,Different Location
+EVT00075,EVT00088,Tokyo,Noida,0.768,Different Location
+EVT00075,EVT00101,Tokyo,Bangkok,0.783,Different Location
+EVT00075,EVT00106,Tokyo,Osaka,0.793,Different Location
+EVT00075,EVT00108,Tokyo,Bangkok,0.783,Different Location
+EVT00075,EVT00111,Tokyo,Seoul,0.779,Different Location
+EVT00075,EVT00130,Tokyo,Warsaw,0.774,Different Location
+EVT00075,EVT00142,Tokyo,Osaka,0.793,Different Location
+EVT00076,EVT00078,Taipei,Hanoi,0.887,Different Location
+EVT00076,EVT00083,Taipei,Osaka,0.883,Different Location
+EVT00076,EVT00114,Taipei,Noida,0.861,Different Location
+EVT00076,EVT00118,Taipei,Austin,0.847,Different Location
+EVT00076,EVT00122,Taipei,Suzhou,0.866,Different Location
+EVT00076,EVT00145,Taipei,Eindhoven,0.874,Different Location
+EVT00076,EVT00149,Taipei,Bengaluru,0.855,Different Location
+EVT00077,EVT00079,Suzhou,Taipei,0.821,Different Location
+EVT00077,EVT00096,Suzhou,Eindhoven,0.807,Different Location
+EVT00077,EVT00100,Suzhou,Pune,0.807,Different Location
+EVT00077,EVT00103,Suzhou,Eindhoven,0.807,Different Location
+EVT00077,EVT00107,Suzhou,Taipei,0.821,Different Location
+EVT00077,EVT00110,Suzhou,Warsaw,0.797,Different Location
+EVT00077,EVT00119,Suzhou,Hanoi,0.824,Different Location
+EVT00077,EVT00123,Suzhou,Bangkok,0.807,Different Location
+EVT00077,EVT00124,Suzhou,Noida,0.791,Different Location
+EVT00077,EVT00135,Suzhou,Gurugram,0.797,Different Location
+EVT00077,EVT00137,Suzhou,Seoul,0.802,Different Location
+EVT00078,EVT00083,Hanoi,Osaka,0.885,Different Location
+EVT00078,EVT00114,Hanoi,Noida,0.863,Different Location
+EVT00078,EVT00118,Hanoi,Austin,0.849,Different Location
+EVT00078,EVT00122,Hanoi,Suzhou,0.868,Different Location
+EVT00078,EVT00145,Hanoi,Eindhoven,0.876,Different Location
+EVT00078,EVT00149,Hanoi,Bengaluru,0.857,Different Location
+EVT00079,EVT00096,Taipei,Eindhoven,0.831,Different Location
+EVT00079,EVT00100,Taipei,Pune,0.831,Different Location
+EVT00079,EVT00103,Taipei,Eindhoven,0.831,Different Location
+EVT00079,EVT00110,Taipei,Warsaw,0.821,Different Location
+EVT00079,EVT00119,Taipei,Hanoi,0.848,Different Location
+EVT00079,EVT00123,Taipei,Bangkok,0.831,Different Location
+EVT00079,EVT00124,Taipei,Noida,0.815,Different Location
+EVT00079,EVT00135,Taipei,Gurugram,0.821,Different Location
+EVT00079,EVT00137,Taipei,Seoul,0.826,Different Location
+EVT00080,EVT00113,Bangkok,Gurugram,0.866,Different Location
+EVT00080,EVT00120,Bangkok,Dresden,0.861,Different Location
+EVT00080,EVT00131,Bangkok,Pune,0.873,Different Location
+EVT00080,EVT00139,Bangkok,San Jose,0.836,Different Location
+EVT00080,EVT00143,Bangkok,Taipei,0.883,Different Location
+EVT00080,EVT00144,Bangkok,San Jose,0.836,Different Location
+EVT00081,EVT00082,Bengaluru,San Jose,0.802,Different Location
+EVT00081,EVT00086,Bengaluru,Munich,0.805,Different Location
+EVT00081,EVT00091,Bengaluru,Suzhou,0.833,Different Location
+EVT00081,EVT00109,Bengaluru,San Jose,0.802,Different Location
+EVT00081,EVT00121,Bengaluru,Eindhoven,0.841,Different Location
+EVT00082,EVT00086,San Jose,Munich,0.785,Different Location
+EVT00082,EVT00091,San Jose,Suzhou,0.813,Different Location
+EVT00082,EVT00121,San Jose,Eindhoven,0.821,Different Location
+EVT00083,EVT00114,Osaka,Noida,0.859,Different Location
+EVT00083,EVT00118,Osaka,Austin,0.845,Different Location
+EVT00083,EVT00122,Osaka,Suzhou,0.864,Different Location
+EVT00083,EVT00145,Osaka,Eindhoven,0.872,Different Location
+EVT00083,EVT00149,Osaka,Bengaluru,0.853,Different Location
+EVT00084,EVT00087,Hanoi,Shanghai,0.791,Different Location
+EVT00084,EVT00126,Hanoi,Pune,0.826,Different Location
+EVT00084,EVT00132,Hanoi,Bangkok,0.814,Different Location
+EVT00084,EVT00134,Hanoi,Bangkok,0.814,Different Location
+EVT00084,EVT00148,Hanoi,Gurugram,0.826,Different Location
+EVT00085,EVT00098,Pune,Osaka,0.799,Different Location
+EVT00085,EVT00102,Pune,Gurugram,0.775,Different Location
+EVT00085,EVT00117,Pune,Dresden,0.768,Different Location
+EVT00085,EVT00129,Pune,Dresden,0.768,Different Location
+EVT00085,EVT00133,Pune,Bangkok,0.786,Different Location
+EVT00086,EVT00091,Munich,Suzhou,0.816,Different Location
+EVT00086,EVT00109,Munich,San Jose,0.785,Different Location
+EVT00086,EVT00121,Munich,Eindhoven,0.823,Different Location
+EVT00087,EVT00126,Shanghai,Pune,0.812,Different Location
+EVT00087,EVT00132,Shanghai,Bangkok,0.8,Different Location
+EVT00087,EVT00134,Shanghai,Bangkok,0.8,Different Location
+EVT00087,EVT00148,Shanghai,Gurugram,0.812,Different Location
+EVT00088,EVT00101,Noida,Bangkok,0.811,Different Location
+EVT00088,EVT00104,Noida,Chennai,0.768,Different Location
+EVT00088,EVT00106,Noida,Osaka,0.821,Different Location
+EVT00088,EVT00108,Noida,Bangkok,0.811,Different Location
+EVT00088,EVT00111,Noida,Seoul,0.806,Different Location
+EVT00088,EVT00112,Noida,Munich,0.768,Different Location
+EVT00088,EVT00130,Noida,Warsaw,0.801,Different Location
+EVT00088,EVT00142,Noida,Osaka,0.821,Different Location
+EVT00090,EVT00125,Penang,Hanoi,0.864,Different Location
+EVT00090,EVT00146,Penang,Shanghai,0.829,Different Location
+EVT00090,EVT00150,Penang,Hanoi,0.864,Different Location
+EVT00091,EVT00109,Suzhou,San Jose,0.813,Different Location
+EVT00091,EVT00121,Suzhou,Eindhoven,0.852,Different Location
+EVT00092,EVT00093,Warsaw,Hanoi,0.896,Different Location
+EVT00092,EVT00094,Warsaw,Eindhoven,0.886,Different Location
+EVT00092,EVT00097,Warsaw,Ho Chi Minh City,0.762,Different Location
+EVT00092,EVT00128,Warsaw,Taipei,0.895,Different Location
+EVT00092,EVT00141,Warsaw,Hanoi,0.896,Different Location
+EVT00093,EVT00094,Hanoi,Eindhoven,0.903,Different Location
+EVT00093,EVT00097,Hanoi,Ho Chi Minh City,0.777,Different Location
+EVT00093,EVT00128,Hanoi,Taipei,0.912,Different Location
+EVT00094,EVT00097,Eindhoven,Ho Chi Minh City,0.768,Different Location
+EVT00094,EVT00128,Eindhoven,Taipei,0.901,Different Location
+EVT00094,EVT00141,Eindhoven,Hanoi,0.903,Different Location
+EVT00095,EVT00127,Pune,Gurugram,0.874,Different Location
+EVT00095,EVT00138,Pune,Hanoi,0.892,Different Location
+EVT00095,EVT00140,Pune,San Jose,0.846,Different Location
+EVT00095,EVT00147,Pune,Chennai,0.848,Different Location
+EVT00096,EVT00100,Eindhoven,Pune,0.817,Different Location
+EVT00096,EVT00107,Eindhoven,Taipei,0.831,Different Location
+EVT00096,EVT00110,Eindhoven,Warsaw,0.807,Different Location
+EVT00096,EVT00119,Eindhoven,Hanoi,0.834,Different Location
+EVT00096,EVT00123,Eindhoven,Bangkok,0.817,Different Location
+EVT00096,EVT00124,Eindhoven,Noida,0.801,Different Location
+EVT00096,EVT00135,Eindhoven,Gurugram,0.807,Different Location
+EVT00096,EVT00137,Eindhoven,Seoul,0.812,Different Location
+EVT00097,EVT00128,Ho Chi Minh City,Taipei,0.776,Different Location
+EVT00097,EVT00141,Ho Chi Minh City,Hanoi,0.777,Different Location
+EVT00098,EVT00099,Osaka,Shanghai,0.761,Different Location
+EVT00098,EVT00102,Osaka,Gurugram,0.787,Different Location
+EVT00098,EVT00105,Osaka,Austin,0.761,Different Location
+EVT00098,EVT00115,Osaka,Austin,0.761,Different Location
+EVT00098,EVT00117,Osaka,Dresden,0.78,Different Location
+EVT00098,EVT00129,Osaka,Dresden,0.78,Different Location
+EVT00098,EVT00133,Osaka,Bangkok,0.799,Different Location
+EVT00098,EVT00136,Osaka,Shanghai,0.761,Different Location
+EVT00100,EVT00103,Pune,Eindhoven,0.817,Different Location
+EVT00100,EVT00107,Pune,Taipei,0.831,Different Location
+EVT00100,EVT00110,Pune,Warsaw,0.807,Different Location
+EVT00100,EVT00119,Pune,Hanoi,0.834,Different Location
+EVT00100,EVT00123,Pune,Bangkok,0.817,Different Location
+EVT00100,EVT00124,Pune,Noida,0.801,Different Location
+EVT00100,EVT00135,Pune,Gurugram,0.807,Different Location
+EVT00100,EVT00137,Pune,Seoul,0.812,Different Location
+EVT00101,EVT00104,Bangkok,Chennai,0.783,Different Location
+EVT00101,EVT00106,Bangkok,Osaka,0.837,Different Location
+EVT00101,EVT00111,Bangkok,Seoul,0.822,Different Location
+EVT00101,EVT00112,Bangkok,Munich,0.783,Different Location
+EVT00101,EVT00130,Bangkok,Warsaw,0.817,Different Location
+EVT00101,EVT00142,Bangkok,Osaka,0.837,Different Location
+EVT00102,EVT00117,Gurugram,Dresden,0.757,Different Location
+EVT00102,EVT00129,Gurugram,Dresden,0.757,Different Location
+EVT00102,EVT00133,Gurugram,Bangkok,0.775,Different Location
+EVT00103,EVT00107,Eindhoven,Taipei,0.831,Different Location
+EVT00103,EVT00110,Eindhoven,Warsaw,0.807,Different Location
+EVT00103,EVT00119,Eindhoven,Hanoi,0.834,Different Location
+EVT00103,EVT00123,Eindhoven,Bangkok,0.817,Different Location
+EVT00103,EVT00124,Eindhoven,Noida,0.801,Different Location
+EVT00103,EVT00135,Eindhoven,Gurugram,0.807,Different Location
+EVT00103,EVT00137,Eindhoven,Seoul,0.812,Different Location
+EVT00104,EVT00106,Chennai,Osaka,0.793,Different Location
+EVT00104,EVT00108,Chennai,Bangkok,0.783,Different Location
+EVT00104,EVT00111,Chennai,Seoul,0.779,Different Location
+EVT00104,EVT00130,Chennai,Warsaw,0.774,Different Location
+EVT00104,EVT00142,Chennai,Osaka,0.793,Different Location
+EVT00106,EVT00108,Osaka,Bangkok,0.837,Different Location
+EVT00106,EVT00111,Osaka,Seoul,0.832,Different Location
+EVT00106,EVT00112,Osaka,Munich,0.793,Different Location
+EVT00106,EVT00130,Osaka,Warsaw,0.827,Different Location
+EVT00107,EVT00110,Taipei,Warsaw,0.821,Different Location
+EVT00107,EVT00119,Taipei,Hanoi,0.848,Different Location
+EVT00107,EVT00123,Taipei,Bangkok,0.831,Different Location
+EVT00107,EVT00124,Taipei,Noida,0.815,Different Location
+EVT00107,EVT00135,Taipei,Gurugram,0.821,Different Location
+EVT00107,EVT00137,Taipei,Seoul,0.826,Different Location
+EVT00108,EVT00111,Bangkok,Seoul,0.822,Different Location
+EVT00108,EVT00112,Bangkok,Munich,0.783,Different Location
+EVT00108,EVT00130,Bangkok,Warsaw,0.817,Different Location
+EVT00108,EVT00142,Bangkok,Osaka,0.837,Different Location
+EVT00109,EVT00121,San Jose,Eindhoven,0.821,Different Location
+EVT00110,EVT00119,Warsaw,Hanoi,0.824,Different Location
+EVT00110,EVT00123,Warsaw,Bangkok,0.807,Different Location
+EVT00110,EVT00124,Warsaw,Noida,0.791,Different Location
+EVT00110,EVT00135,Warsaw,Gurugram,0.797,Different Location
+EVT00110,EVT00137,Warsaw,Seoul,0.802,Different Location
+EVT00111,EVT00112,Seoul,Munich,0.779,Different Location
+EVT00111,EVT00130,Seoul,Warsaw,0.812,Different Location
+EVT00111,EVT00142,Seoul,Osaka,0.832,Different Location
+EVT00112,EVT00130,Munich,Warsaw,0.774,Different Location
+EVT00112,EVT00142,Munich,Osaka,0.793,Different Location
+EVT00113,EVT00120,Gurugram,Dresden,0.854,Different Location
+EVT00113,EVT00131,Gurugram,Pune,0.866,Different Location
+EVT00113,EVT00139,Gurugram,San Jose,0.829,Different Location
+EVT00113,EVT00143,Gurugram,Taipei,0.876,Different Location
+EVT00113,EVT00144,Gurugram,San Jose,0.829,Different Location
+EVT00114,EVT00118,Noida,Austin,0.824,Different Location
+EVT00114,EVT00122,Noida,Suzhou,0.842,Different Location
+EVT00114,EVT00145,Noida,Eindhoven,0.85,Different Location
+EVT00114,EVT00149,Noida,Bengaluru,0.831,Different Location
+EVT00117,EVT00133,Dresden,Bangkok,0.768,Different Location
+EVT00118,EVT00122,Austin,Suzhou,0.829,Different Location
+EVT00118,EVT00145,Austin,Eindhoven,0.837,Different Location
+EVT00118,EVT00149,Austin,Bengaluru,0.818,Different Location
+EVT00119,EVT00123,Hanoi,Bangkok,0.834,Different Location
+EVT00119,EVT00124,Hanoi,Noida,0.817,Different Location
+EVT00119,EVT00135,Hanoi,Gurugram,0.824,Different Location
+EVT00119,EVT00137,Hanoi,Seoul,0.829,Different Location
+EVT00120,EVT00131,Dresden,Pune,0.861,Different Location
+EVT00120,EVT00139,Dresden,San Jose,0.825,Different Location
+EVT00120,EVT00143,Dresden,Taipei,0.871,Different Location
+EVT00120,EVT00144,Dresden,San Jose,0.825,Different Location
+EVT00122,EVT00145,Suzhou,Eindhoven,0.855,Different Location
+EVT00122,EVT00149,Suzhou,Bengaluru,0.836,Different Location
+EVT00123,EVT00124,Bangkok,Noida,0.801,Different Location
+EVT00123,EVT00135,Bangkok,Gurugram,0.807,Different Location
+EVT00123,EVT00137,Bangkok,Seoul,0.812,Different Location
+EVT00124,EVT00135,Noida,Gurugram,0.791,Different Location
+EVT00124,EVT00137,Noida,Seoul,0.796,Different Location
+EVT00125,EVT00146,Hanoi,Shanghai,0.864,Different Location
+EVT00126,EVT00132,Pune,Bangkok,0.835,Different Location
+EVT00126,EVT00134,Pune,Bangkok,0.835,Different Location
+EVT00126,EVT00148,Pune,Gurugram,1.0,Different Location
+EVT00127,EVT00138,Gurugram,Hanoi,0.885,Different Location
+EVT00127,EVT00140,Gurugram,San Jose,0.839,Different Location
+EVT00127,EVT00147,Gurugram,Chennai,0.841,Different Location
+EVT00128,EVT00141,Taipei,Hanoi,0.912,Different Location
+EVT00129,EVT00133,Dresden,Bangkok,0.768,Different Location
+EVT00130,EVT00142,Warsaw,Osaka,0.827,Different Location
+EVT00131,EVT00139,Pune,San Jose,0.836,Different Location
+EVT00131,EVT00143,Pune,Taipei,0.883,Different Location
+EVT00131,EVT00144,Pune,San Jose,0.836,Different Location
+EVT00132,EVT00148,Bangkok,Gurugram,0.835,Different Location
+EVT00134,EVT00148,Bangkok,Gurugram,0.835,Different Location
+EVT00135,EVT00137,Gurugram,Seoul,0.802,Different Location
+EVT00138,EVT00140,Hanoi,San Jose,0.857,Different Location
+EVT00138,EVT00147,Hanoi,Chennai,0.859,Different Location
+EVT00139,EVT00143,San Jose,Taipei,0.846,Different Location
+EVT00140,EVT00147,San Jose,Chennai,0.814,Different Location
+EVT00143,EVT00144,Taipei,San Jose,0.846,Different Location
+EVT00145,EVT00149,Eindhoven,Bengaluru,0.844,Different Location
+EVT00146,EVT00150,Shanghai,Hanoi,0.864,Different Location
