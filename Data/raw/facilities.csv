@@ -1,0 +1,151 @@
+﻿FacilityID,FacilityName,FacilityType,City,Country,CapacityUnitsPerDay,StorageCapacityUnits,OperationalStatus,Latitude,Longitude
+FAC0001,Taipei Distribution Center 001,Distribution Center,Taipei,Taiwan,1733,83797,Operational,-14.69468,59.22579
+FAC0002,San Jose Distribution Center 002,Distribution Center,San Jose,USA,14356,431835,Operational,-26.87274,-15.43774
+FAC0003,Penang Assembly Plant 003,Assembly Plant,Penang,Malaysia,2524,248438,Operational,32.41104,-50.52723
+FAC0004,Noida Port 004,Port,Noida,India,2275,363808,Operational,-32.74778,114.32223
+FAC0005,Munich Port 005,Port,Munich,Germany,10495,126060,Operational,22.18635,3.0309
+FAC0006,Tijuana Port 006,Port,Tijuana,Mexico,11137,224064,Operational,-30.91879,-110.13879
+FAC0007,Hanoi Manufacturing Plant 007,Manufacturing Plant,Hanoi,Vietnam,2092,133102,Limited,-22.79024,0.2156
+FAC0008,San Jose Assembly Plant 008,Assembly Plant,San Jose,USA,7366,317935,Operational,-21.09294,-10.0556
+FAC0009,Taipei Distribution Center 009,Distribution Center,Taipei,Taiwan,10586,223970,Limited,-9.82339,62.92438
+FAC0010,Osaka Distribution Center 010,Distribution Center,Osaka,Japan,7785,133791,Limited,-26.05808,61.70527
+FAC0011,Munich Port 011,Port,Munich,Germany,1492,218739,Operational,52.13862,131.48786
+FAC0012,Ho Chi Minh City Manufacturing Plant 012,Manufacturing Plant,Ho Chi Minh City,Vietnam,11358,121204,Operational,18.74314,-114.34027
+FAC0013,Chennai Warehouse 013,Warehouse,Chennai,India,2563,422603,Operational,-28.82509,82.7667
+FAC0014,Osaka Assembly Plant 014,Assembly Plant,Osaka,Japan,4038,436273,Limited,-5.42964,-80.89814
+FAC0015,Eindhoven Manufacturing Plant 015,Manufacturing Plant,Eindhoven,Netherlands,5042,460052,Temporarily Closed,53.87746,23.1571
+FAC0016,Tokyo Manufacturing Plant 016,Manufacturing Plant,Tokyo,Japan,11330,464268,Operational,-33.66257,89.34594
+FAC0017,Singapore Assembly Plant 017,Assembly Plant,Singapore,Singapore,5804,18273,Operational,-30.28409,76.55529
+FAC0018,Bangkok Manufacturing Plant 018,Manufacturing Plant,Bangkok,Thailand,12716,43322,Operational,35.02153,16.00806
+FAC0019,Taipei Distribution Center 019,Distribution Center,Taipei,Taiwan,8754,126155,Limited,-31.09715,87.55515
+FAC0020,San Jose Assembly Plant 020,Assembly Plant,San Jose,USA,5441,250146,Operational,-32.19644,144.62549
+FAC0021,Noida Distribution Center 021,Distribution Center,Noida,India,11741,66603,Operational,46.87307,-100.52496
+FAC0022,Suzhou Port 022,Port,Suzhou,China,10466,87769,Operational,-10.24856,47.76533
+FAC0023,Munich Port 023,Port,Munich,Germany,6740,323205,Operational,5.83439,40.4381
+FAC0024,Taipei Manufacturing Plant 024,Manufacturing Plant,Taipei,Taiwan,14472,353258,Operational,34.20665,71.02258
+FAC0025,Osaka Distribution Center 025,Distribution Center,Osaka,Japan,7898,475615,Operational,-4.49615,0.17721
+FAC0026,Gurugram Manufacturing Plant 026,Manufacturing Plant,Gurugram,India,5620,233747,Operational,-12.05992,132.70202
+FAC0027,San Jose Distribution Center 027,Distribution Center,San Jose,USA,1599,57828,Operational,-26.60929,-94.41043
+FAC0028,Warsaw Port 028,Port,Warsaw,Poland,13800,78217,Operational,17.78186,28.8204
+FAC0029,Chennai Manufacturing Plant 029,Manufacturing Plant,Chennai,India,7230,195387,Limited,49.70169,-7.92173
+FAC0030,Warsaw Manufacturing Plant 030,Manufacturing Plant,Warsaw,Poland,5212,324787,Operational,-25.67595,14.46432
+FAC0031,Seoul Distribution Center 031,Distribution Center,Seoul,South Korea,4174,454216,Operational,41.08361,-22.59632
+FAC0032,Penang Assembly Plant 032,Assembly Plant,Penang,Malaysia,4205,433216,Operational,15.48691,83.36962
+FAC0033,Eindhoven Assembly Plant 033,Assembly Plant,Eindhoven,Netherlands,11558,346959,Operational,19.80954,54.32528
+FAC0034,Tijuana Port 034,Port,Tijuana,Mexico,974,104589,Operational,33.61686,124.20744
+FAC0035,Pune Manufacturing Plant 035,Manufacturing Plant,Pune,India,3472,466058,Operational,24.16102,-101.55986
+FAC0036,Warsaw Manufacturing Plant 036,Manufacturing Plant,Warsaw,Poland,2003,401177,Operational,-1.1425,0.21613
+FAC0037,Tokyo Port 037,Port,Tokyo,Japan,5605,388324,Operational,49.72667,37.9993
+FAC0038,Shanghai Warehouse 038,Warehouse,Shanghai,China,3079,405541,Operational,25.65718,-47.89275
+FAC0039,San Jose Distribution Center 039,Distribution Center,San Jose,USA,8457,328282,Operational,-10.41498,80.05993
+FAC0040,Taipei Port 040,Port,Taipei,Taiwan,7543,68138,Operational,26.06376,8.95768
+FAC0041,San Jose Port 041,Port,San Jose,USA,1244,125615,Operational,18.93925,-117.96292
+FAC0042,Bengaluru Warehouse 042,Warehouse,Bengaluru,India,13072,81950,Operational,-8.94976,-88.20415
+FAC0043,Hanoi Distribution Center 043,Distribution Center,Hanoi,Vietnam,3378,77730,Operational,28.33041,12.56952
+FAC0044,San Jose Port 044,Port,San Jose,USA,1680,218179,Limited,-31.1928,-115.03349
+FAC0045,Suzhou Port 045,Port,Suzhou,China,9933,235068,Operational,28.85491,-9.3111
+FAC0046,Taipei Distribution Center 046,Distribution Center,Taipei,Taiwan,841,180272,Operational,50.28529,1.92568
+FAC0047,Tijuana Port 047,Port,Tijuana,Mexico,1943,238962,Operational,-13.10152,36.05089
+FAC0048,Bangkok Manufacturing Plant 048,Manufacturing Plant,Bangkok,Thailand,6984,466405,Operational,-4.4438,-31.73682
+FAC0049,Tokyo Manufacturing Plant 049,Manufacturing Plant,Tokyo,Japan,8863,341992,Operational,10.89569,120.06952
+FAC0050,Pune Port 050,Port,Pune,India,12417,439364,Operational,-21.70791,-92.7568
+FAC0051,Penang Warehouse 051,Warehouse,Penang,Malaysia,3342,325830,Operational,33.32371,-100.03138
+FAC0052,Austin Distribution Center 052,Distribution Center,Austin,USA,8101,405546,Operational,17.15213,60.50037
+FAC0053,Dresden Assembly Plant 053,Assembly Plant,Dresden,Germany,5795,463114,Temporarily Closed,-6.5475,-3.46285
+FAC0054,Hanoi Distribution Center 054,Distribution Center,Hanoi,Vietnam,10844,168765,Operational,18.22778,-26.73531
+FAC0055,Suzhou Port 055,Port,Suzhou,China,8065,246933,Operational,-1.81362,-43.92459
+FAC0056,Austin Manufacturing Plant 056,Manufacturing Plant,Austin,USA,10576,321468,Operational,6.64405,26.89384
+FAC0057,Warsaw Manufacturing Plant 057,Manufacturing Plant,Warsaw,Poland,7868,486603,Operational,23.66537,-34.79541
+FAC0058,Hanoi Assembly Plant 058,Assembly Plant,Hanoi,Vietnam,2971,42439,Operational,37.98701,101.90495
+FAC0059,Tijuana Manufacturing Plant 059,Manufacturing Plant,Tijuana,Mexico,8766,348756,Operational,-12.70306,-3.99406
+FAC0060,Ho Chi Minh City Assembly Plant 060,Assembly Plant,Ho Chi Minh City,Vietnam,9064,329713,Operational,-1.44332,-45.0332
+FAC0061,Gurugram Port 061,Port,Gurugram,India,11623,323464,Operational,21.77979,-31.31792
+FAC0062,Chennai Manufacturing Plant 062,Manufacturing Plant,Chennai,India,9641,365666,Operational,-12.32038,105.66506
+FAC0063,Eindhoven Warehouse 063,Warehouse,Eindhoven,Netherlands,5961,52730,Operational,-22.27145,-27.29749
+FAC0064,Austin Distribution Center 064,Distribution Center,Austin,USA,2612,321972,Operational,-27.37529,28.11435
+FAC0065,Austin Port 065,Port,Austin,USA,13823,77000,Operational,39.60631,75.77529
+FAC0066,San Jose Assembly Plant 066,Assembly Plant,San Jose,USA,2031,348703,Operational,10.76396,-115.16891
+FAC0067,Bengaluru Warehouse 067,Warehouse,Bengaluru,India,4009,189166,Limited,8.76438,-59.96609
+FAC0068,Seoul Warehouse 068,Warehouse,Seoul,South Korea,1764,165080,Operational,-25.89733,84.2818
+FAC0069,Warsaw Assembly Plant 069,Assembly Plant,Warsaw,Poland,1118,357041,Operational,33.96768,-85.272
+FAC0070,Noida Warehouse 070,Warehouse,Noida,India,3158,104815,Operational,34.3988,94.39659
+FAC0071,Tokyo Distribution Center 071,Distribution Center,Tokyo,Japan,1215,225408,Operational,29.76271,136.94098
+FAC0072,Eindhoven Port 072,Port,Eindhoven,Netherlands,12827,402448,Operational,-13.93974,-56.62035
+FAC0073,Hanoi Warehouse 073,Warehouse,Hanoi,Vietnam,6526,365628,Limited,53.59958,2.34519
+FAC0074,Bengaluru Distribution Center 074,Distribution Center,Bengaluru,India,8739,286540,Operational,-20.41476,-67.0801
+FAC0075,Eindhoven Warehouse 075,Warehouse,Eindhoven,Netherlands,14803,141073,Operational,8.25316,-21.62879
+FAC0076,Taipei Assembly Plant 076,Assembly Plant,Taipei,Taiwan,14445,75367,Operational,33.68051,-47.71031
+FAC0077,Bangkok Warehouse 077,Warehouse,Bangkok,Thailand,14115,239361,Operational,46.94545,96.42636
+FAC0078,Pune Manufacturing Plant 078,Manufacturing Plant,Pune,India,7297,37921,Operational,-1.34347,-17.66598
+FAC0079,Suzhou Port 079,Port,Suzhou,China,4178,24778,Operational,-26.08252,69.39663
+FAC0080,Chennai Warehouse 080,Warehouse,Chennai,India,2754,30081,Operational,39.67854,64.45908
+FAC0081,Seoul Distribution Center 081,Distribution Center,Seoul,South Korea,7849,332619,Operational,-27.86968,-52.18016
+FAC0082,Seoul Assembly Plant 082,Assembly Plant,Seoul,South Korea,12415,329228,Operational,-24.99318,-43.65308
+FAC0083,Bengaluru Manufacturing Plant 083,Manufacturing Plant,Bengaluru,India,1282,135010,Operational,36.45092,1.13511
+FAC0084,Taipei Distribution Center 084,Distribution Center,Taipei,Taiwan,10276,291046,Operational,11.38382,-55.88639
+FAC0085,Seoul Port 085,Port,Seoul,South Korea,7532,10820,Operational,-13.34922,-9.60959
+FAC0086,San Jose Manufacturing Plant 086,Manufacturing Plant,San Jose,USA,9076,199060,Operational,12.34535,14.44184
+FAC0087,Bangkok Assembly Plant 087,Assembly Plant,Bangkok,Thailand,833,214710,Limited,-31.0819,-17.47645
+FAC0088,Pune Port 088,Port,Pune,India,12744,18515,Operational,-28.91964,-56.10163
+FAC0089,San Jose Manufacturing Plant 089,Manufacturing Plant,San Jose,USA,13140,315084,Operational,-5.07333,-108.25104
+FAC0090,Munich Port 090,Port,Munich,Germany,13828,347010,Operational,35.12283,3.12507
+FAC0091,Tijuana Distribution Center 091,Distribution Center,Tijuana,Mexico,10850,105566,Operational,-29.32095,85.69046
+FAC0092,Ho Chi Minh City Manufacturing Plant 092,Manufacturing Plant,Ho Chi Minh City,Vietnam,5307,115691,Operational,-17.04771,-108.89493
+FAC0093,Bengaluru Assembly Plant 093,Assembly Plant,Bengaluru,India,7024,437507,Operational,-12.20176,79.62209
+FAC0094,Osaka Port 094,Port,Osaka,Japan,6348,462008,Operational,42.92184,-32.03996
+FAC0095,Taipei Port 095,Port,Taipei,Taiwan,7659,476347,Operational,4.5763,133.46686
+FAC0096,Chennai Warehouse 096,Warehouse,Chennai,India,8629,372843,Operational,48.18794,17.6081
+FAC0097,Suzhou Distribution Center 097,Distribution Center,Suzhou,China,1793,235762,Operational,39.01072,24.55072
+FAC0098,Chennai Manufacturing Plant 098,Manufacturing Plant,Chennai,India,1811,181924,Operational,-7.41537,39.69473
+FAC0099,Gurugram Warehouse 099,Warehouse,Gurugram,India,11801,242735,Operational,-31.18804,110.55985
+FAC0100,Pune Assembly Plant 100,Assembly Plant,Pune,India,7626,153946,Operational,36.233,-104.80011
+FAC0101,San Jose Distribution Center 101,Distribution Center,San Jose,USA,6452,279004,Operational,26.14695,132.48919
+FAC0102,Seoul Assembly Plant 102,Assembly Plant,Seoul,South Korea,11609,419632,Operational,-23.6393,-57.46122
+FAC0103,Austin Port 103,Port,Austin,USA,6433,210725,Limited,-32.08532,-79.33889
+FAC0104,Ho Chi Minh City Port 104,Port,Ho Chi Minh City,Vietnam,6595,242752,Operational,16.65296,20.30687
+FAC0105,Noida Port 105,Port,Noida,India,11142,156113,Operational,-24.78962,74.95384
+FAC0106,Hanoi Assembly Plant 106,Assembly Plant,Hanoi,Vietnam,6840,488959,Operational,-11.4401,-51.02321
+FAC0107,Ho Chi Minh City Warehouse 107,Warehouse,Ho Chi Minh City,Vietnam,10524,159724,Operational,54.8766,-66.95274
+FAC0108,Seoul Manufacturing Plant 108,Manufacturing Plant,Seoul,South Korea,7906,100521,Limited,5.06001,-96.73545
+FAC0109,San Jose Port 109,Port,San Jose,USA,11441,192150,Operational,14.49974,-43.054
+FAC0110,Bengaluru Warehouse 110,Warehouse,Bengaluru,India,12162,382015,Limited,22.393,90.32954
+FAC0111,Bangkok Warehouse 111,Warehouse,Bangkok,Thailand,2488,115371,Operational,-13.69374,10.91581
+FAC0112,Pune Assembly Plant 112,Assembly Plant,Pune,India,9876,203415,Operational,53.47108,-85.61062
+FAC0113,Suzhou Manufacturing Plant 113,Manufacturing Plant,Suzhou,China,5567,218750,Temporarily Closed,29.69827,19.30935
+FAC0114,Gurugram Assembly Plant 114,Assembly Plant,Gurugram,India,1708,75707,Temporarily Closed,22.81047,-0.75676
+FAC0115,San Jose Assembly Plant 115,Assembly Plant,San Jose,USA,6144,77284,Limited,35.22366,49.54539
+FAC0116,Tokyo Warehouse 116,Warehouse,Tokyo,Japan,7588,273645,Limited,-30.01284,-87.0973
+FAC0117,Seoul Port 117,Port,Seoul,South Korea,3197,94917,Operational,28.83989,-28.30388
+FAC0118,Bangkok Port 118,Port,Bangkok,Thailand,14359,51345,Operational,22.15514,25.97298
+FAC0119,Seoul Port 119,Port,Seoul,South Korea,10566,289696,Operational,22.68887,36.82924
+FAC0120,Dresden Warehouse 120,Warehouse,Dresden,Germany,3304,355365,Operational,46.18008,-30.53081
+FAC0121,Dresden Manufacturing Plant 121,Manufacturing Plant,Dresden,Germany,14020,462870,Operational,-30.90844,49.98524
+FAC0122,Dresden Port 122,Port,Dresden,Germany,11168,120524,Operational,2.49281,49.33267
+FAC0123,Hanoi Assembly Plant 123,Assembly Plant,Hanoi,Vietnam,5245,346544,Limited,8.46503,93.24236
+FAC0124,San Jose Distribution Center 124,Distribution Center,San Jose,USA,5373,247787,Operational,-29.60783,-3.50454
+FAC0125,Hanoi Distribution Center 125,Distribution Center,Hanoi,Vietnam,3842,188358,Operational,-6.86758,70.36616
+FAC0126,Warsaw Port 126,Port,Warsaw,Poland,7032,78559,Operational,11.34821,-91.86126
+FAC0127,Singapore Distribution Center 127,Distribution Center,Singapore,Singapore,2507,150232,Operational,-22.32101,-106.5896
+FAC0128,Noida Assembly Plant 128,Assembly Plant,Noida,India,7350,140165,Limited,46.20797,95.57163
+FAC0129,Dresden Port 129,Port,Dresden,Germany,3610,410095,Operational,54.63725,3.70601
+FAC0130,Bengaluru Distribution Center 130,Distribution Center,Bengaluru,India,879,57211,Limited,10.49,136.17196
+FAC0131,Osaka Assembly Plant 131,Assembly Plant,Osaka,Japan,6281,35510,Operational,9.54048,113.81996
+FAC0132,Austin Distribution Center 132,Distribution Center,Austin,USA,5181,291380,Operational,-25.32526,-84.50724
+FAC0133,Penang Port 133,Port,Penang,Malaysia,13015,221421,Operational,1.05235,31.12464
+FAC0134,Osaka Port 134,Port,Osaka,Japan,9564,161310,Operational,10.383,82.56709
+FAC0135,Penang Assembly Plant 135,Assembly Plant,Penang,Malaysia,11647,330362,Operational,52.75745,-15.61552
+FAC0136,Chennai Assembly Plant 136,Assembly Plant,Chennai,India,6490,405819,Operational,19.22167,-13.63242
+FAC0137,Shanghai Manufacturing Plant 137,Manufacturing Plant,Shanghai,China,1137,81846,Operational,37.35693,17.62317
+FAC0138,Seoul Assembly Plant 138,Assembly Plant,Seoul,South Korea,8946,83285,Operational,20.17613,-76.93696
+FAC0139,Eindhoven Port 139,Port,Eindhoven,Netherlands,10227,186356,Operational,10.87427,9.80936
+FAC0140,Dresden Port 140,Port,Dresden,Germany,8280,437687,Operational,-5.18844,-90.95478
+FAC0141,Gurugram Assembly Plant 141,Assembly Plant,Gurugram,India,5540,427728,Limited,43.48892,46.75403
+FAC0142,Eindhoven Distribution Center 142,Distribution Center,Eindhoven,Netherlands,4850,353718,Operational,34.85458,33.07311
+FAC0143,Warsaw Manufacturing Plant 143,Manufacturing Plant,Warsaw,Poland,10060,261893,Operational,21.61227,44.22999
+FAC0144,Noida Warehouse 144,Warehouse,Noida,India,13962,366896,Operational,16.53132,65.63804
+FAC0145,Osaka Manufacturing Plant 145,Manufacturing Plant,Osaka,Japan,7725,174465,Operational,2.16641,-65.9687
+FAC0146,Bangkok Assembly Plant 146,Assembly Plant,Bangkok,Thailand,8226,467607,Operational,30.46619,67.03044
+FAC0147,Bangkok Warehouse 147,Warehouse,Bangkok,Thailand,9689,180419,Temporarily Closed,8.05339,-20.14143
+FAC0148,Tokyo Distribution Center 148,Distribution Center,Tokyo,Japan,9234,189477,Operational,25.82817,109.92842
+FAC0149,San Jose Port 149,Port,San Jose,USA,10495,263849,Operational,-12.81328,27.89296
+FAC0150,Singapore Port 150,Port,Singapore,Singapore,13134,161521,Operational,27.12159,9.58582

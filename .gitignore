@@ -14,3 +14,7 @@ node_modules/
 .vscode/
 .DS_Store
 *.log
+
+# Logs and test database
+logs/
+Backend/tests/test.db
