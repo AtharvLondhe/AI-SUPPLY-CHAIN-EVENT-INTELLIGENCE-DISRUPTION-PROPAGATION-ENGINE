@@ -1,5 +1,5 @@
 class DataValidationError(Exception):
-    """CSV madhe chuk astana vaparto. errors = chukanchi list."""
+    """Raised when uploaded CSV data fails schema or business validation."""
 
     def __init__(self, errors):
         self.errors = errors

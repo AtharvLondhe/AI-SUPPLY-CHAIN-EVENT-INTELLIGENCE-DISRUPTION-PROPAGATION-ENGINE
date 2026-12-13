@@ -12,8 +12,20 @@ log = logging.getLogger(__name__)
 MAX_ERRORS = 20
 
 
+def _parse_dates(series: pd.Series, formats: str | list[str]) -> pd.Series:
+    fmt_list = [formats] if isinstance(formats, str) else list(formats)
+    result = pd.Series(pd.NaT, index=series.index, dtype="datetime64[ns]")
+    for fmt in fmt_list:
+        remaining = series.notna() & result.isna()
+        if not remaining.any():
+            break
+        parsed = pd.to_datetime(series[remaining], format=fmt, errors="coerce")
+        result.loc[remaining] = parsed
+    return result
+
+
 def clean(dataset: str, df: pd.DataFrame):
-    """Columns che naav badalto, numbers ani dates convert karto. (df, errors) parat deto."""
+    """Rename columns to DB names and parse numeric and date/datetime fields."""
     spec = DATASETS[dataset]
     df = df.rename(columns=spec["columns"]).copy()
     errors = []
@@ -21,13 +33,14 @@ def clean(dataset: str, df: pd.DataFrame):
     for col in spec["ints"] + spec["floats"]:
         num = pd.to_numeric(df[col], errors="coerce")
         for i in df.index[df[col].notna() & num.isna()]:
-            errors.append(f"Row {i + 2}: {col} number nahi ('{df.at[i, col]}')")
+            errors.append(f"Row {i + 2}: {col} is not a valid number ('{df.at[i, col]}')")
         df[col] = num
 
     for col, fmt in {**spec["dates"], **spec["datetimes"]}.items():
-        parsed = pd.to_datetime(df[col], format=fmt, errors="coerce")
+        parsed = _parse_dates(df[col], fmt)
+        expected_fmt = fmt if isinstance(fmt, str) else " or ".join(fmt)
         for i in df.index[df[col].notna() & parsed.isna()]:
-            errors.append(f"Row {i + 2}: {col} date barobar nahi ('{df.at[i, col]}', format {fmt})")
+            errors.append(f"Row {i + 2}: {col} has an invalid date ('{df.at[i, col]}', expected {expected_fmt})")
         df[col] = parsed
     return df, errors
 
@@ -38,35 +51,35 @@ def validate(dataset: str, df: pd.DataFrame, db: Session) -> list[str]:
     errors = []
 
     for i in df.index[df[key].isna()]:
-        errors.append(f"Row {i + 2}: {key} rikama aahe")
+        errors.append(f"Row {i + 2}: {key} is empty")
     for i in df.index[df[key].notna() & df[key].duplicated(keep=False)]:
-        errors.append(f"Row {i + 2}: {key} '{df.at[i, key]}' file madhe don vela aahe")
+        errors.append(f"Row {i + 2}: duplicate {key} '{df.at[i, key]}' in CSV")
 
     for col in spec["min_zero"]:
         for i in df.index[df[col] < 0]:
-            errors.append(f"Row {i + 2}: {col} minus aahe ({df.at[i, col]})")
+            errors.append(f"Row {i + 2}: {col} cannot be negative ({df.at[i, col]})")
 
     for first, second in spec["date_order"]:
         for i in df.index[df[first] > df[second]]:
-            errors.append(f"Row {i + 2}: {first} {second} chya nantar aahe")
+            errors.append(f"Row {i + 2}: {first} cannot be after {second}")
 
     for col, other_dataset, other_col in spec["fks"]:
         model = MODELS[other_dataset]
         known = {v for (v,) in db.execute(select(getattr(model, other_col)))}
         for i in df.index[df[col].notna() & ~df[col].isin(known)]:
             errors.append(
-                f"Row {i + 2}: {col} '{df.at[i, col]}' {other_dataset} table madhe nahi "
-                f"(aadhi {other_dataset} load kar)"
+                f"Row {i + 2}: {col} '{df.at[i, col]}' was not found in {other_dataset} "
+                f"(load {other_dataset} first)"
             )
 
     if dataset == "products":
         for i in df.index[df["bom_part_numbers"].isna()]:
-            errors.append(f"Row {i + 2}: bom_part_numbers rikama aahe")
+            errors.append(f"Row {i + 2}: bom_part_numbers is empty")
     return errors
 
 
 def _py(value, col, spec):
-    """pandas value -> normal Python value (None, int, float, date, datetime)."""
+    """Convert pandas value to native Python type (None, int, float, date, datetime)."""
     if value is None or value is pd.NA or (not isinstance(value, str) and pd.isna(value)):
         return None
     if col in spec["ints"]:
@@ -86,7 +99,7 @@ def load_dataset(db: Session, dataset: str, raw_df: pd.DataFrame, dry_run: bool 
     if not errors:
         errors = validate(dataset, df, db)
     if errors:
-        log.warning("%s: %d chuka sapadlya", dataset, len(errors))
+        log.warning("%s: found %d validation error(s)", dataset, len(errors))
         raise DataValidationError(errors[:MAX_ERRORS])
 
     model = MODELS[dataset]
@@ -118,9 +131,9 @@ def load_dataset(db: Session, dataset: str, raw_df: pd.DataFrame, dry_run: bool 
         db.commit()
     except Exception:
         db.rollback()
-        log.exception("%s load fail zala, rollback kela", dataset)
+        log.exception("Failed to load %s; transaction rolled back", dataset)
         raise
-    log.info("%s load zale: %s", dataset, summary)
+    log.info("Loaded %s: %s", dataset, summary)
     return summary
 
 

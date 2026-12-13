@@ -14,7 +14,7 @@ MAX_UPLOAD_MB = int(os.getenv("MAX_UPLOAD_MB", "10"))
 
 
 def build_database_url():
-    # DATABASE_URL set asel (udaharan tests madhe SQLite) tar toch vapar
+    # Use DATABASE_URL when explicitly set (for example, SQLite during tests).
     override = os.getenv("DATABASE_URL")
     if override:
         return override

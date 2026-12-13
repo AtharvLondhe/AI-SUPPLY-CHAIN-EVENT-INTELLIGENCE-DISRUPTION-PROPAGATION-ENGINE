@@ -5,7 +5,7 @@ from app.config import LOG_DIR, LOG_LEVEL
 
 
 def setup_logging():
-    """Console madhe ani logs/app.log madhe log lihito."""
+    """Configure console and rotating file logging (logs/app.log)."""
     root = logging.getLogger()
     if getattr(root, "_sc_configured", False):
         return

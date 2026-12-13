@@ -1,9 +1,10 @@
 import os
 from pathlib import Path
 
-# app import hona aadhi: tests sathi SQLite vapar (Docker/Postgres nako)
+# Set before importing app so tests use local SQLite and in-memory eager Celery tasks
 TEST_DB = Path(__file__).resolve().parent / "test.db"
 os.environ["DATABASE_URL"] = f"sqlite:///{TEST_DB.as_posix()}"
+os.environ.setdefault("CELERY_ALWAYS_EAGER", "1")
 
 import pytest
 from fastapi.testclient import TestClient

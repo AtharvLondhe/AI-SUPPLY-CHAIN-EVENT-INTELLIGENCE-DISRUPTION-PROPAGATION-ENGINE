@@ -10,7 +10,7 @@ def main() -> int:
         for name in LOAD_ORDER:
             path = RAW_DIR / f"{name}.csv"
             if not path.exists():
-                print(f"[SKIP] {name}: {path} sapadli nahi")
+                print(f"[SKIP] {name}: {path} not found")
                 continue
             try:
                 df = read_csv_bytes(name, path.read_bytes())
@@ -20,7 +20,7 @@ def main() -> int:
                 for line in exc.errors:
                     print("   -", line)
                 return 1
-            print(f"[OK]   {name}: {result['inserted']} nave, {result['updated']} update")
+            print(f"[OK]   {name}: {result['inserted']} inserted, {result['updated']} updated")
     return 0
 
 

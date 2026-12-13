@@ -4,6 +4,7 @@ import uuid
 
 import pandas as pd
 from fastapi import Depends, FastAPI, Request
+from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
 from sqlalchemy import text
 from sqlalchemy.exc import SQLAlchemyError
@@ -13,14 +14,28 @@ from app.config import RAW_DIR
 from app.database import get_db
 from app.errors import DataValidationError
 from app.logging_config import setup_logging
-from app.routers import ingest, lists
+from app.routers import entities, events, graph, ingest, jobs, lists, summary
 
 setup_logging()
 log = logging.getLogger("app")
 
-app = FastAPI(title="Supply Chain Event Intelligence API", version="0.1.0")
+app = FastAPI(title="Supply Chain Event Intelligence API", version="0.2.0")
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:3000"],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
+)
+
 app.include_router(ingest.router)
 app.include_router(lists.router)
+app.include_router(jobs.router)
+app.include_router(events.router)
+app.include_router(entities.router)
+app.include_router(graph.router)
+app.include_router(summary.router)
 
 CSV_NAMES = ["suppliers", "facilities", "products", "orders", "shipments", "events"]
 
@@ -32,7 +47,7 @@ async def log_requests(request: Request, call_next):
     try:
         response = await call_next(request)
     except Exception:
-        log.exception("[%s] %s %s crash zala", request_id, request.method, request.url.path)
+        log.exception("[%s] %s %s failed with unhandled error", request_id, request.method, request.url.path)
         return JSONResponse(
             status_code=500,
             content={"error": "internal_error", "request_id": request_id},
@@ -54,7 +69,7 @@ async def database_error_handler(request: Request, exc: SQLAlchemyError):
     log.error("Database error", exc_info=exc)
     return JSONResponse(
         status_code=503,
-        content={"error": "database_error", "message": "Database sobat problem aahe. Docker chalu aahe ka?"},
+        content={"error": "database_error", "message": "Database connection failed. Make sure PostgreSQL is running."},
     )
 
 
@@ -78,5 +93,5 @@ def data_files():
             df = pd.read_csv(path)
             result[name] = {"rows": len(df), "columns": list(df.columns)}
         else:
-            result[name] = {"error": "file sapadli nahi (data/raw madhe thev)"}
+            result[name] = {"error": "File not found in data/raw"}
     return result
