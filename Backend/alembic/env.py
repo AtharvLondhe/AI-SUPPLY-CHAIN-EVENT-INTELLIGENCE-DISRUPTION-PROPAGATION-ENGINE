@@ -37,5 +37,3 @@ if context.is_offline_mode():
     run_migrations_offline()
 else:
     run_migrations_online()
-    LOG_LEVEL=INFO
-MAX_UPLOAD_MB=10

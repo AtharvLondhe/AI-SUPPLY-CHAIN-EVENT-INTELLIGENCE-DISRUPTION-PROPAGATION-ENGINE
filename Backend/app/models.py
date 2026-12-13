@@ -52,7 +52,7 @@ class Product(Base):
 
 
 class ProductPart(Base):
-    """BOM: ek product madhe konte parts (CMP-xxxxx) aahet."""
+    """Bill of Materials mapping: which component parts belong to each product SKU."""
 
     __tablename__ = "product_parts"
     __table_args__ = (UniqueConstraint("sku", "part_number", name="uq_product_part"),)
@@ -109,7 +109,36 @@ class Event(Base):
     duration_estimate_days: Mapped[int | None] = mapped_column(Integer)
 
 
-# dataset naav -> table class
+class CanonicalEntity(Base):
+    """Canonical supply-chain entity record used for entity resolution and graph linking."""
+
+    __tablename__ = "canonical_entities"
+
+    canonical_id: Mapped[str] = mapped_column(String(40), primary_key=True)
+    entity_type: Mapped[str] = mapped_column(String(30), index=True)
+    canonical_name: Mapped[str] = mapped_column(String(150), index=True)
+    source_table: Mapped[str] = mapped_column(String(30))
+    source_id: Mapped[str] = mapped_column(String(40), index=True)
+    city: Mapped[str | None] = mapped_column(String(100))
+    country: Mapped[str | None] = mapped_column(String(100))
+    confidence: Mapped[float] = mapped_column(Float, default=1.0)
+
+
+class EntityAlias(Base):
+    """Known alternative names, abbreviations, or supplier codes mapped to a canonical entity."""
+
+    __tablename__ = "entity_aliases"
+    __table_args__ = (UniqueConstraint("canonical_id", "normalized_name", name="uq_entity_alias"),)
+
+    id: Mapped[int] = mapped_column(Integer, primary_key=True, autoincrement=True)
+    canonical_id: Mapped[str] = mapped_column(ForeignKey("canonical_entities.canonical_id"), index=True)
+    alias_name: Mapped[str] = mapped_column(String(150))
+    normalized_name: Mapped[str] = mapped_column(String(150), index=True)
+    source: Mapped[str | None] = mapped_column(String(50), default="system")
+    confidence: Mapped[float] = mapped_column(Float, default=1.0)
+
+
+# Dataset key -> SQLAlchemy model class
 MODELS = {
     "suppliers": Supplier,
     "facilities": Facility,

@@ -1,25 +1,10 @@
-from sqlalchemy import create_engine
-from sqlalchemy.orm import sessionmaker
-
-from app.config import DATABASE_URL
-
-engine = create_engine(DATABASE_URL, pool_pre_ping=True)
-SessionLocal = sessionmaker(bind=engine, autoflush=False, autocommit=False)
-
-
-def get_db():
-    db = SessionLocal()
-    try:
-        yield db
-    finally:
-        db.close()
 import io
 
 import pandas as pd
 
 from app.errors import DataValidationError
 
-# Prince chya 6 CSV files che columns (CSV naav -> database naav)
+# Expected CSV schemas for the 6 core supply-chain datasets (CSV column -> DB column)
 DATASETS = {
     "suppliers": {
         "key": "supplier_id",
@@ -75,7 +60,10 @@ DATASETS = {
             "CustomerSegment": "customer_segment",
         },
         "ints": ["quantity"], "floats": [],
-        "dates": {"order_date": "%Y-%m-%d", "required_date": "%Y-%m-%d"},
+        "dates": {
+            "order_date": ["%Y-%m-%d", "%d.%m.%y", "%d-%m-%Y"],
+            "required_date": ["%Y-%m-%d", "%d.%m.%y", "%d-%m-%Y"],
+        },
         "datetimes": {}, "min_zero": ["quantity"],
         "date_order": [("order_date", "required_date")],
         "fks": [("sku", "products", "sku"),
@@ -92,7 +80,10 @@ DATASETS = {
             "Quantity": "quantity", "FreightCostUSD": "freight_cost_usd",
         },
         "ints": ["quantity"], "floats": ["freight_cost_usd"],
-        "dates": {"dispatch_date": "%d-%m-%Y", "eta": "%d-%m-%Y"},
+        "dates": {
+            "dispatch_date": ["%d-%m-%Y", "%d.%m.%y", "%Y-%m-%d"],
+            "eta": ["%d-%m-%Y", "%d.%m.%y", "%Y-%m-%d"],
+        },
         "datetimes": {}, "min_zero": ["quantity", "freight_cost_usd"],
         "date_order": [("dispatch_date", "eta")],
         "fks": [("supplier_id", "suppliers", "supplier_id"),
@@ -111,28 +102,35 @@ DATASETS = {
             "DurationEstimateDays": "duration_estimate_days",
         },
         "ints": ["duration_estimate_days"], "floats": [], "dates": {},
-        "datetimes": {"event_timestamp": "%d-%m-%Y %H:%M"},
+        "datetimes": {
+            "event_timestamp": [
+                "%d-%m-%Y %H:%M",
+                "%d.%m.%y %H:%M",
+                "%Y-%m-%d %H:%M:%S",
+                "%Y-%m-%dT%H:%M:%S",
+            ]
+        },
         "min_zero": ["duration_estimate_days"], "date_order": [],
         "fks": [("location_facility_id", "facilities", "facility_id")],
     },
 }
 
-# FK mule ya kramane load karave lagtat
+# Foreign-key dependencies require loading datasets in this order
 LOAD_ORDER = ["facilities", "suppliers", "products", "orders", "shipments", "events"]
 
 
 def read_csv_bytes(dataset: str, raw: bytes) -> pd.DataFrame:
-    """CSV vachto ani expected columns aahet ka te tapasto."""
+    """Read uploaded CSV bytes and verify that all expected columns are present."""
     spec = DATASETS[dataset]
     try:
         df = pd.read_csv(io.BytesIO(raw), dtype=str, keep_default_na=False)
     except Exception as exc:
-        raise DataValidationError([f"CSV vachta aali nahi: {exc}"])
+        raise DataValidationError([f"Could not read CSV file: {exc}"])
     df.columns = [str(c).strip() for c in df.columns]
     missing = [c for c in spec["columns"] if c not in df.columns]
     if missing:
-        raise DataValidationError([f"Ya columns chya files madhe nahit: {', '.join(missing)}"])
+        raise DataValidationError([f"Missing required columns: {', '.join(missing)}"])
     if df.empty:
-        raise DataValidationError(["CSV rikami aahe"])
+        raise DataValidationError(["CSV file is empty"])
     df = df[list(spec["columns"])]
     return df.replace("", pd.NA)
