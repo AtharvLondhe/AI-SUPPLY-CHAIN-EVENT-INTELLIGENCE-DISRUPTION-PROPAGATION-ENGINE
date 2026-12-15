@@ -1,0 +1,151 @@
+FacilityID,FacilityName,FacilityType,City,Country,CapacityUnitsPerDay,StorageCapacityUnits,OperationalStatus,Latitude,Longitude,Location,GeoPoint,CoordinateSystem,LocationAccuracy
+FAC0001,Taipei Distribution Center 001,Distribution Center,Taipei,Taiwan,1733,83797,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0002,San Jose Distribution Center 002,Distribution Center,San Jose,USA,14356,431835,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0003,Penang Assembly Plant 003,Assembly Plant,Penang,Malaysia,2524,248438,Operational,5.4065013,100.2559077,"Penang, Malaysia","5.4065013,100.2559077",EPSG:4326,Approximate city-level coordinates
+FAC0004,Noida Port 004,Port,Noida,India,2275,363808,Operational,28.5706333,77.3272147,"Noida, India","28.5706333,77.3272147",EPSG:4326,Approximate city-level coordinates
+FAC0005,Munich Port 005,Port,Munich,Germany,10495,126060,Operational,48.1371079,11.5753822,"Munich, Germany","48.1371079,11.5753822",EPSG:4326,Approximate city-level coordinates
+FAC0006,Tijuana Port 006,Port,Tijuana,Mexico,11137,224064,Operational,32.5364775,-117.0371232,"Tijuana, Mexico","32.5364775,-117.0371232",EPSG:4326,Approximate city-level coordinates
+FAC0007,Hanoi Manufacturing Plant 007,Manufacturing Plant,Hanoi,Vietnam,2092,133102,Limited,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0008,San Jose Assembly Plant 008,Assembly Plant,San Jose,USA,7366,317935,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0009,Taipei Distribution Center 009,Distribution Center,Taipei,Taiwan,10586,223970,Limited,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0010,Osaka Distribution Center 010,Distribution Center,Osaka,Japan,7785,133791,Limited,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0011,Munich Port 011,Port,Munich,Germany,1492,218739,Operational,48.1371079,11.5753822,"Munich, Germany","48.1371079,11.5753822",EPSG:4326,Approximate city-level coordinates
+FAC0012,Ho Chi Minh City Manufacturing Plant 012,Manufacturing Plant,Ho Chi Minh City,Vietnam,11358,121204,Operational,10.7737261,106.7166008,"Ho Chi Minh City, Vietnam","10.7737261,106.7166008",EPSG:4326,Approximate city-level coordinates
+FAC0013,Chennai Warehouse 013,Warehouse,Chennai,India,2563,422603,Operational,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0014,Osaka Assembly Plant 014,Assembly Plant,Osaka,Japan,4038,436273,Limited,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0015,Eindhoven Manufacturing Plant 015,Manufacturing Plant,Eindhoven,Netherlands,5042,460052,Temporarily Closed,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0016,Tokyo Manufacturing Plant 016,Manufacturing Plant,Tokyo,Japan,11330,464268,Operational,35.6768601,139.7638947,"Tokyo, Japan","35.6768601,139.7638947",EPSG:4326,Approximate city-level coordinates
+FAC0017,Singapore Assembly Plant 017,Assembly Plant,Singapore,Singapore,5804,18273,Operational,1.2899175,103.8519072,"Singapore, Singapore","1.2899175,103.8519072",EPSG:4326,Approximate city-level coordinates
+FAC0018,Bangkok Manufacturing Plant 018,Manufacturing Plant,Bangkok,Thailand,12716,43322,Operational,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0019,Taipei Distribution Center 019,Distribution Center,Taipei,Taiwan,8754,126155,Limited,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0020,San Jose Assembly Plant 020,Assembly Plant,San Jose,USA,5441,250146,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0021,Noida Distribution Center 021,Distribution Center,Noida,India,11741,66603,Operational,28.5706333,77.3272147,"Noida, India","28.5706333,77.3272147",EPSG:4326,Approximate city-level coordinates
+FAC0022,Suzhou Port 022,Port,Suzhou,China,10466,87769,Operational,31.311123,120.6212881,"Suzhou, China","31.311123,120.6212881",EPSG:4326,Approximate city-level coordinates
+FAC0023,Munich Port 023,Port,Munich,Germany,6740,323205,Operational,48.1371079,11.5753822,"Munich, Germany","48.1371079,11.5753822",EPSG:4326,Approximate city-level coordinates
+FAC0024,Taipei Manufacturing Plant 024,Manufacturing Plant,Taipei,Taiwan,14472,353258,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0025,Osaka Distribution Center 025,Distribution Center,Osaka,Japan,7898,475615,Operational,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0026,Gurugram Manufacturing Plant 026,Manufacturing Plant,Gurugram,India,5620,233747,Operational,28.4646148,77.0299194,"Gurugram, India","28.4646148,77.0299194",EPSG:4326,Approximate city-level coordinates
+FAC0027,San Jose Distribution Center 027,Distribution Center,San Jose,USA,1599,57828,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0028,Warsaw Port 028,Port,Warsaw,Poland,13800,78217,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0029,Chennai Manufacturing Plant 029,Manufacturing Plant,Chennai,India,7230,195387,Limited,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0030,Warsaw Manufacturing Plant 030,Manufacturing Plant,Warsaw,Poland,5212,324787,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0031,Seoul Distribution Center 031,Distribution Center,Seoul,South Korea,4174,454216,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0032,Penang Assembly Plant 032,Assembly Plant,Penang,Malaysia,4205,433216,Operational,5.4065013,100.2559077,"Penang, Malaysia","5.4065013,100.2559077",EPSG:4326,Approximate city-level coordinates
+FAC0033,Eindhoven Assembly Plant 033,Assembly Plant,Eindhoven,Netherlands,11558,346959,Operational,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0034,Tijuana Port 034,Port,Tijuana,Mexico,974,104589,Operational,32.5364775,-117.0371232,"Tijuana, Mexico","32.5364775,-117.0371232",EPSG:4326,Approximate city-level coordinates
+FAC0035,Pune Manufacturing Plant 035,Manufacturing Plant,Pune,India,3472,466058,Operational,18.5213738,73.8545071,"Pune, India","18.5213738,73.8545071",EPSG:4326,Approximate city-level coordinates
+FAC0036,Warsaw Manufacturing Plant 036,Manufacturing Plant,Warsaw,Poland,2003,401177,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0037,Tokyo Port 037,Port,Tokyo,Japan,5605,388324,Operational,35.6768601,139.7638947,"Tokyo, Japan","35.6768601,139.7638947",EPSG:4326,Approximate city-level coordinates
+FAC0038,Shanghai Warehouse 038,Warehouse,Shanghai,China,3079,405541,Operational,31.2312707,121.4700152,"Shanghai, China","31.2312707,121.4700152",EPSG:4326,Approximate city-level coordinates
+FAC0039,San Jose Distribution Center 039,Distribution Center,San Jose,USA,8457,328282,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0040,Taipei Port 040,Port,Taipei,Taiwan,7543,68138,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0041,San Jose Port 041,Port,San Jose,USA,1244,125615,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0042,Bengaluru Warehouse 042,Warehouse,Bengaluru,India,13072,81950,Operational,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0043,Hanoi Distribution Center 043,Distribution Center,Hanoi,Vietnam,3378,77730,Operational,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0044,San Jose Port 044,Port,San Jose,USA,1680,218179,Limited,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0045,Suzhou Port 045,Port,Suzhou,China,9933,235068,Operational,31.311123,120.6212881,"Suzhou, China","31.311123,120.6212881",EPSG:4326,Approximate city-level coordinates
+FAC0046,Taipei Distribution Center 046,Distribution Center,Taipei,Taiwan,841,180272,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0047,Tijuana Port 047,Port,Tijuana,Mexico,1943,238962,Operational,32.5364775,-117.0371232,"Tijuana, Mexico","32.5364775,-117.0371232",EPSG:4326,Approximate city-level coordinates
+FAC0048,Bangkok Manufacturing Plant 048,Manufacturing Plant,Bangkok,Thailand,6984,466405,Operational,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0049,Tokyo Manufacturing Plant 049,Manufacturing Plant,Tokyo,Japan,8863,341992,Operational,35.6768601,139.7638947,"Tokyo, Japan","35.6768601,139.7638947",EPSG:4326,Approximate city-level coordinates
+FAC0050,Pune Port 050,Port,Pune,India,12417,439364,Operational,18.5213738,73.8545071,"Pune, India","18.5213738,73.8545071",EPSG:4326,Approximate city-level coordinates
+FAC0051,Penang Warehouse 051,Warehouse,Penang,Malaysia,3342,325830,Operational,5.4065013,100.2559077,"Penang, Malaysia","5.4065013,100.2559077",EPSG:4326,Approximate city-level coordinates
+FAC0052,Austin Distribution Center 052,Distribution Center,Austin,USA,8101,405546,Operational,30.2649261,-97.7474086,"Austin, USA","30.2649261,-97.7474086",EPSG:4326,Approximate city-level coordinates
+FAC0053,Dresden Assembly Plant 053,Assembly Plant,Dresden,Germany,5795,463114,Temporarily Closed,51.0493286,13.7381437,"Dresden, Germany","51.0493286,13.7381437",EPSG:4326,Approximate city-level coordinates
+FAC0054,Hanoi Distribution Center 054,Distribution Center,Hanoi,Vietnam,10844,168765,Operational,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0055,Suzhou Port 055,Port,Suzhou,China,8065,246933,Operational,31.311123,120.6212881,"Suzhou, China","31.311123,120.6212881",EPSG:4326,Approximate city-level coordinates
+FAC0056,Austin Manufacturing Plant 056,Manufacturing Plant,Austin,USA,10576,321468,Operational,30.2649261,-97.7474086,"Austin, USA","30.2649261,-97.7474086",EPSG:4326,Approximate city-level coordinates
+FAC0057,Warsaw Manufacturing Plant 057,Manufacturing Plant,Warsaw,Poland,7868,486603,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0058,Hanoi Assembly Plant 058,Assembly Plant,Hanoi,Vietnam,2971,42439,Operational,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0059,Tijuana Manufacturing Plant 059,Manufacturing Plant,Tijuana,Mexico,8766,348756,Operational,32.5364775,-117.0371232,"Tijuana, Mexico","32.5364775,-117.0371232",EPSG:4326,Approximate city-level coordinates
+FAC0060,Ho Chi Minh City Assembly Plant 060,Assembly Plant,Ho Chi Minh City,Vietnam,9064,329713,Operational,10.7737261,106.7166008,"Ho Chi Minh City, Vietnam","10.7737261,106.7166008",EPSG:4326,Approximate city-level coordinates
+FAC0061,Gurugram Port 061,Port,Gurugram,India,11623,323464,Operational,28.4646148,77.0299194,"Gurugram, India","28.4646148,77.0299194",EPSG:4326,Approximate city-level coordinates
+FAC0062,Chennai Manufacturing Plant 062,Manufacturing Plant,Chennai,India,9641,365666,Operational,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0063,Eindhoven Warehouse 063,Warehouse,Eindhoven,Netherlands,5961,52730,Operational,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0064,Austin Distribution Center 064,Distribution Center,Austin,USA,2612,321972,Operational,30.2649261,-97.7474086,"Austin, USA","30.2649261,-97.7474086",EPSG:4326,Approximate city-level coordinates
+FAC0065,Austin Port 065,Port,Austin,USA,13823,77000,Operational,30.2649261,-97.7474086,"Austin, USA","30.2649261,-97.7474086",EPSG:4326,Approximate city-level coordinates
+FAC0066,San Jose Assembly Plant 066,Assembly Plant,San Jose,USA,2031,348703,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0067,Bengaluru Warehouse 067,Warehouse,Bengaluru,India,4009,189166,Limited,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0068,Seoul Warehouse 068,Warehouse,Seoul,South Korea,1764,165080,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0069,Warsaw Assembly Plant 069,Assembly Plant,Warsaw,Poland,1118,357041,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0070,Noida Warehouse 070,Warehouse,Noida,India,3158,104815,Operational,28.5706333,77.3272147,"Noida, India","28.5706333,77.3272147",EPSG:4326,Approximate city-level coordinates
+FAC0071,Tokyo Distribution Center 071,Distribution Center,Tokyo,Japan,1215,225408,Operational,35.6768601,139.7638947,"Tokyo, Japan","35.6768601,139.7638947",EPSG:4326,Approximate city-level coordinates
+FAC0072,Eindhoven Port 072,Port,Eindhoven,Netherlands,12827,402448,Operational,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0073,Hanoi Warehouse 073,Warehouse,Hanoi,Vietnam,6526,365628,Limited,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0074,Bengaluru Distribution Center 074,Distribution Center,Bengaluru,India,8739,286540,Operational,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0075,Eindhoven Warehouse 075,Warehouse,Eindhoven,Netherlands,14803,141073,Operational,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0076,Taipei Assembly Plant 076,Assembly Plant,Taipei,Taiwan,14445,75367,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0077,Bangkok Warehouse 077,Warehouse,Bangkok,Thailand,14115,239361,Operational,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0078,Pune Manufacturing Plant 078,Manufacturing Plant,Pune,India,7297,37921,Operational,18.5213738,73.8545071,"Pune, India","18.5213738,73.8545071",EPSG:4326,Approximate city-level coordinates
+FAC0079,Suzhou Port 079,Port,Suzhou,China,4178,24778,Operational,31.311123,120.6212881,"Suzhou, China","31.311123,120.6212881",EPSG:4326,Approximate city-level coordinates
+FAC0080,Chennai Warehouse 080,Warehouse,Chennai,India,2754,30081,Operational,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0081,Seoul Distribution Center 081,Distribution Center,Seoul,South Korea,7849,332619,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0082,Seoul Assembly Plant 082,Assembly Plant,Seoul,South Korea,12415,329228,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0083,Bengaluru Manufacturing Plant 083,Manufacturing Plant,Bengaluru,India,1282,135010,Operational,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0084,Taipei Distribution Center 084,Distribution Center,Taipei,Taiwan,10276,291046,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0085,Seoul Port 085,Port,Seoul,South Korea,7532,10820,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0086,San Jose Manufacturing Plant 086,Manufacturing Plant,San Jose,USA,9076,199060,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0087,Bangkok Assembly Plant 087,Assembly Plant,Bangkok,Thailand,833,214710,Limited,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0088,Pune Port 088,Port,Pune,India,12744,18515,Operational,18.5213738,73.8545071,"Pune, India","18.5213738,73.8545071",EPSG:4326,Approximate city-level coordinates
+FAC0089,San Jose Manufacturing Plant 089,Manufacturing Plant,San Jose,USA,13140,315084,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0090,Munich Port 090,Port,Munich,Germany,13828,347010,Operational,48.1371079,11.5753822,"Munich, Germany","48.1371079,11.5753822",EPSG:4326,Approximate city-level coordinates
+FAC0091,Tijuana Distribution Center 091,Distribution Center,Tijuana,Mexico,10850,105566,Operational,32.5364775,-117.0371232,"Tijuana, Mexico","32.5364775,-117.0371232",EPSG:4326,Approximate city-level coordinates
+FAC0092,Ho Chi Minh City Manufacturing Plant 092,Manufacturing Plant,Ho Chi Minh City,Vietnam,5307,115691,Operational,10.7737261,106.7166008,"Ho Chi Minh City, Vietnam","10.7737261,106.7166008",EPSG:4326,Approximate city-level coordinates
+FAC0093,Bengaluru Assembly Plant 093,Assembly Plant,Bengaluru,India,7024,437507,Operational,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0094,Osaka Port 094,Port,Osaka,Japan,6348,462008,Operational,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0095,Taipei Port 095,Port,Taipei,Taiwan,7659,476347,Operational,25.0375198,121.5636796,"Taipei, Taiwan","25.0375198,121.5636796",EPSG:4326,Approximate city-level coordinates
+FAC0096,Chennai Warehouse 096,Warehouse,Chennai,India,8629,372843,Operational,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0097,Suzhou Distribution Center 097,Distribution Center,Suzhou,China,1793,235762,Operational,31.311123,120.6212881,"Suzhou, China","31.311123,120.6212881",EPSG:4326,Approximate city-level coordinates
+FAC0098,Chennai Manufacturing Plant 098,Manufacturing Plant,Chennai,India,1811,181924,Operational,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0099,Gurugram Warehouse 099,Warehouse,Gurugram,India,11801,242735,Operational,28.4646148,77.0299194,"Gurugram, India","28.4646148,77.0299194",EPSG:4326,Approximate city-level coordinates
+FAC0100,Pune Assembly Plant 100,Assembly Plant,Pune,India,7626,153946,Operational,18.5213738,73.8545071,"Pune, India","18.5213738,73.8545071",EPSG:4326,Approximate city-level coordinates
+FAC0101,San Jose Distribution Center 101,Distribution Center,San Jose,USA,6452,279004,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0102,Seoul Assembly Plant 102,Assembly Plant,Seoul,South Korea,11609,419632,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0103,Austin Port 103,Port,Austin,USA,6433,210725,Limited,30.2649261,-97.7474086,"Austin, USA","30.2649261,-97.7474086",EPSG:4326,Approximate city-level coordinates
+FAC0104,Ho Chi Minh City Port 104,Port,Ho Chi Minh City,Vietnam,6595,242752,Operational,10.7737261,106.7166008,"Ho Chi Minh City, Vietnam","10.7737261,106.7166008",EPSG:4326,Approximate city-level coordinates
+FAC0105,Noida Port 105,Port,Noida,India,11142,156113,Operational,28.5706333,77.3272147,"Noida, India","28.5706333,77.3272147",EPSG:4326,Approximate city-level coordinates
+FAC0106,Hanoi Assembly Plant 106,Assembly Plant,Hanoi,Vietnam,6840,488959,Operational,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0107,Ho Chi Minh City Warehouse 107,Warehouse,Ho Chi Minh City,Vietnam,10524,159724,Operational,10.7737261,106.7166008,"Ho Chi Minh City, Vietnam","10.7737261,106.7166008",EPSG:4326,Approximate city-level coordinates
+FAC0108,Seoul Manufacturing Plant 108,Manufacturing Plant,Seoul,South Korea,7906,100521,Limited,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0109,San Jose Port 109,Port,San Jose,USA,11441,192150,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0110,Bengaluru Warehouse 110,Warehouse,Bengaluru,India,12162,382015,Limited,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0111,Bangkok Warehouse 111,Warehouse,Bangkok,Thailand,2488,115371,Operational,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0112,Pune Assembly Plant 112,Assembly Plant,Pune,India,9876,203415,Operational,18.5213738,73.8545071,"Pune, India","18.5213738,73.8545071",EPSG:4326,Approximate city-level coordinates
+FAC0113,Suzhou Manufacturing Plant 113,Manufacturing Plant,Suzhou,China,5567,218750,Temporarily Closed,31.311123,120.6212881,"Suzhou, China","31.311123,120.6212881",EPSG:4326,Approximate city-level coordinates
+FAC0114,Gurugram Assembly Plant 114,Assembly Plant,Gurugram,India,1708,75707,Temporarily Closed,28.4646148,77.0299194,"Gurugram, India","28.4646148,77.0299194",EPSG:4326,Approximate city-level coordinates
+FAC0115,San Jose Assembly Plant 115,Assembly Plant,San Jose,USA,6144,77284,Limited,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0116,Tokyo Warehouse 116,Warehouse,Tokyo,Japan,7588,273645,Limited,35.6768601,139.7638947,"Tokyo, Japan","35.6768601,139.7638947",EPSG:4326,Approximate city-level coordinates
+FAC0117,Seoul Port 117,Port,Seoul,South Korea,3197,94917,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0118,Bangkok Port 118,Port,Bangkok,Thailand,14359,51345,Operational,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0119,Seoul Port 119,Port,Seoul,South Korea,10566,289696,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0120,Dresden Warehouse 120,Warehouse,Dresden,Germany,3304,355365,Operational,51.0493286,13.7381437,"Dresden, Germany","51.0493286,13.7381437",EPSG:4326,Approximate city-level coordinates
+FAC0121,Dresden Manufacturing Plant 121,Manufacturing Plant,Dresden,Germany,14020,462870,Operational,51.0493286,13.7381437,"Dresden, Germany","51.0493286,13.7381437",EPSG:4326,Approximate city-level coordinates
+FAC0122,Dresden Port 122,Port,Dresden,Germany,11168,120524,Operational,51.0493286,13.7381437,"Dresden, Germany","51.0493286,13.7381437",EPSG:4326,Approximate city-level coordinates
+FAC0123,Hanoi Assembly Plant 123,Assembly Plant,Hanoi,Vietnam,5245,346544,Limited,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0124,San Jose Distribution Center 124,Distribution Center,San Jose,USA,5373,247787,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0125,Hanoi Distribution Center 125,Distribution Center,Hanoi,Vietnam,3842,188358,Operational,21.0283334,105.854041,"Hanoi, Vietnam","21.0283334,105.854041",EPSG:4326,Approximate city-level coordinates
+FAC0126,Warsaw Port 126,Port,Warsaw,Poland,7032,78559,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0127,Singapore Distribution Center 127,Distribution Center,Singapore,Singapore,2507,150232,Operational,1.2899175,103.8519072,"Singapore, Singapore","1.2899175,103.8519072",EPSG:4326,Approximate city-level coordinates
+FAC0128,Noida Assembly Plant 128,Assembly Plant,Noida,India,7350,140165,Limited,28.5706333,77.3272147,"Noida, India","28.5706333,77.3272147",EPSG:4326,Approximate city-level coordinates
+FAC0129,Dresden Port 129,Port,Dresden,Germany,3610,410095,Operational,51.0493286,13.7381437,"Dresden, Germany","51.0493286,13.7381437",EPSG:4326,Approximate city-level coordinates
+FAC0130,Bengaluru Distribution Center 130,Distribution Center,Bengaluru,India,879,57211,Limited,12.9767936,77.590082,"Bengaluru, India","12.9767936,77.590082",EPSG:4326,Approximate city-level coordinates
+FAC0131,Osaka Assembly Plant 131,Assembly Plant,Osaka,Japan,6281,35510,Operational,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0132,Austin Distribution Center 132,Distribution Center,Austin,USA,5181,291380,Operational,30.2649261,-97.7474086,"Austin, USA","30.2649261,-97.7474086",EPSG:4326,Approximate city-level coordinates
+FAC0133,Penang Port 133,Port,Penang,Malaysia,13015,221421,Operational,5.4065013,100.2559077,"Penang, Malaysia","5.4065013,100.2559077",EPSG:4326,Approximate city-level coordinates
+FAC0134,Osaka Port 134,Port,Osaka,Japan,9564,161310,Operational,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0135,Penang Assembly Plant 135,Assembly Plant,Penang,Malaysia,11647,330362,Operational,5.4065013,100.2559077,"Penang, Malaysia","5.4065013,100.2559077",EPSG:4326,Approximate city-level coordinates
+FAC0136,Chennai Assembly Plant 136,Assembly Plant,Chennai,India,6490,405819,Operational,13.0800915,80.2807978,"Chennai, India","13.0800915,80.2807978",EPSG:4326,Approximate city-level coordinates
+FAC0137,Shanghai Manufacturing Plant 137,Manufacturing Plant,Shanghai,China,1137,81846,Operational,31.2312707,121.4700152,"Shanghai, China","31.2312707,121.4700152",EPSG:4326,Approximate city-level coordinates
+FAC0138,Seoul Assembly Plant 138,Assembly Plant,Seoul,South Korea,8946,83285,Operational,37.5666791,126.9782914,"Seoul, South Korea","37.5666791,126.9782914",EPSG:4326,Approximate city-level coordinates
+FAC0139,Eindhoven Port 139,Port,Eindhoven,Netherlands,10227,186356,Operational,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0140,Dresden Port 140,Port,Dresden,Germany,8280,437687,Operational,51.0493286,13.7381437,"Dresden, Germany","51.0493286,13.7381437",EPSG:4326,Approximate city-level coordinates
+FAC0141,Gurugram Assembly Plant 141,Assembly Plant,Gurugram,India,5540,427728,Limited,28.4646148,77.0299194,"Gurugram, India","28.4646148,77.0299194",EPSG:4326,Approximate city-level coordinates
+FAC0142,Eindhoven Distribution Center 142,Distribution Center,Eindhoven,Netherlands,4850,353718,Operational,51.4485569,5.4501225,"Eindhoven, Netherlands","51.4485569,5.4501225",EPSG:4326,Approximate city-level coordinates
+FAC0143,Warsaw Manufacturing Plant 143,Manufacturing Plant,Warsaw,Poland,10060,261893,Operational,52.2319581,21.0067249,"Warsaw, Poland","52.2319581,21.0067249",EPSG:4326,Approximate city-level coordinates
+FAC0144,Noida Warehouse 144,Warehouse,Noida,India,13962,366896,Operational,28.5706333,77.3272147,"Noida, India","28.5706333,77.3272147",EPSG:4326,Approximate city-level coordinates
+FAC0145,Osaka Manufacturing Plant 145,Manufacturing Plant,Osaka,Japan,7725,174465,Operational,34.6937569,135.5014539,"Osaka, Japan","34.6937569,135.5014539",EPSG:4326,Approximate city-level coordinates
+FAC0146,Bangkok Assembly Plant 146,Assembly Plant,Bangkok,Thailand,8226,467607,Operational,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0147,Bangkok Warehouse 147,Warehouse,Bangkok,Thailand,9689,180419,Temporarily Closed,13.7524938,100.4935089,"Bangkok, Thailand","13.7524938,100.4935089",EPSG:4326,Approximate city-level coordinates
+FAC0148,Tokyo Distribution Center 148,Distribution Center,Tokyo,Japan,9234,189477,Operational,35.6768601,139.7638947,"Tokyo, Japan","35.6768601,139.7638947",EPSG:4326,Approximate city-level coordinates
+FAC0149,San Jose Port 149,Port,San Jose,USA,10495,263849,Operational,37.3361663,-121.890591,"San Jose, USA","37.3361663,-121.890591",EPSG:4326,Approximate city-level coordinates
+FAC0150,Singapore Port 150,Port,Singapore,Singapore,13134,161521,Operational,1.2899175,103.8519072,"Singapore, Singapore","1.2899175,103.8519072",EPSG:4326,Approximate city-level coordinates
