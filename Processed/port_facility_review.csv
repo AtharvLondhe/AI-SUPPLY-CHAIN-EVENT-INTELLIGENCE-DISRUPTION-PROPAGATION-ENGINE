@@ -1,0 +1,42 @@
+FacilityID,FacilityName,FacilityType,City,Country,CapacityUnitsPerDay,StorageCapacityUnits,OperationalStatus,Latitude,Longitude,Geographic_Review,Verified_Port,Review_Notes
+FAC0004,Noida Port 004,Port,Noida,India,2275,363808,Operational,28.5706333,77.3272147,Pending,Pending,Check actual facility location and type
+FAC0005,Munich Port 005,Port,Munich,Germany,10495,126060,Operational,48.1371079,11.5753822,Pending,Pending,Check actual facility location and type
+FAC0006,Tijuana Port 006,Port,Tijuana,Mexico,11137,224064,Operational,32.5364775,-117.0371232,Pending,Pending,Check actual facility location and type
+FAC0011,Munich Port 011,Port,Munich,Germany,1492,218739,Operational,48.1371079,11.5753822,Pending,Pending,Check actual facility location and type
+FAC0022,Suzhou Port 022,Port,Suzhou,China,10466,87769,Operational,31.311123,120.6212881,Pending,Pending,Check actual facility location and type
+FAC0023,Munich Port 023,Port,Munich,Germany,6740,323205,Operational,48.1371079,11.5753822,Pending,Pending,Check actual facility location and type
+FAC0028,Warsaw Port 028,Port,Warsaw,Poland,13800,78217,Operational,52.2319581,21.0067249,Pending,Pending,Check actual facility location and type
+FAC0034,Tijuana Port 034,Port,Tijuana,Mexico,974,104589,Operational,32.5364775,-117.0371232,Pending,Pending,Check actual facility location and type
+FAC0037,Tokyo Port 037,Port,Tokyo,Japan,5605,388324,Operational,35.6768601,139.7638947,Pending,Pending,Check actual facility location and type
+FAC0040,Taipei Port 040,Port,Taipei,Taiwan,7543,68138,Operational,25.0375198,121.5636796,Pending,Pending,Check actual facility location and type
+FAC0041,San Jose Port 041,Port,San Jose,USA,1244,125615,Operational,37.3361663,-121.890591,Pending,Pending,Check actual facility location and type
+FAC0044,San Jose Port 044,Port,San Jose,USA,1680,218179,Limited,37.3361663,-121.890591,Pending,Pending,Check actual facility location and type
+FAC0045,Suzhou Port 045,Port,Suzhou,China,9933,235068,Operational,31.311123,120.6212881,Pending,Pending,Check actual facility location and type
+FAC0047,Tijuana Port 047,Port,Tijuana,Mexico,1943,238962,Operational,32.5364775,-117.0371232,Pending,Pending,Check actual facility location and type
+FAC0050,Pune Port 050,Port,Pune,India,12417,439364,Operational,18.5213738,73.8545071,Pending,Pending,Check actual facility location and type
+FAC0055,Suzhou Port 055,Port,Suzhou,China,8065,246933,Operational,31.311123,120.6212881,Pending,Pending,Check actual facility location and type
+FAC0061,Gurugram Port 061,Port,Gurugram,India,11623,323464,Operational,28.4646148,77.0299194,Pending,Pending,Check actual facility location and type
+FAC0065,Austin Port 065,Port,Austin,USA,13823,77000,Operational,30.2649261,-97.7474086,Pending,Pending,Check actual facility location and type
+FAC0072,Eindhoven Port 072,Port,Eindhoven,Netherlands,12827,402448,Operational,51.4485569,5.4501225,Pending,Pending,Check actual facility location and type
+FAC0079,Suzhou Port 079,Port,Suzhou,China,4178,24778,Operational,31.311123,120.6212881,Pending,Pending,Check actual facility location and type
+FAC0085,Seoul Port 085,Port,Seoul,South Korea,7532,10820,Operational,37.5666791,126.9782914,Pending,Pending,Check actual facility location and type
+FAC0088,Pune Port 088,Port,Pune,India,12744,18515,Operational,18.5213738,73.8545071,Pending,Pending,Check actual facility location and type
+FAC0090,Munich Port 090,Port,Munich,Germany,13828,347010,Operational,48.1371079,11.5753822,Pending,Pending,Check actual facility location and type
+FAC0094,Osaka Port 094,Port,Osaka,Japan,6348,462008,Operational,34.6937569,135.5014539,Pending,Pending,Check actual facility location and type
+FAC0095,Taipei Port 095,Port,Taipei,Taiwan,7659,476347,Operational,25.0375198,121.5636796,Pending,Pending,Check actual facility location and type
+FAC0103,Austin Port 103,Port,Austin,USA,6433,210725,Limited,30.2649261,-97.7474086,Pending,Pending,Check actual facility location and type
+FAC0104,Ho Chi Minh City Port 104,Port,Ho Chi Minh City,Vietnam,6595,242752,Operational,10.7737261,106.7166008,Pending,Pending,Check actual facility location and type
+FAC0105,Noida Port 105,Port,Noida,India,11142,156113,Operational,28.5706333,77.3272147,Pending,Pending,Check actual facility location and type
+FAC0109,San Jose Port 109,Port,San Jose,USA,11441,192150,Operational,37.3361663,-121.890591,Pending,Pending,Check actual facility location and type
+FAC0117,Seoul Port 117,Port,Seoul,South Korea,3197,94917,Operational,37.5666791,126.9782914,Pending,Pending,Check actual facility location and type
+FAC0118,Bangkok Port 118,Port,Bangkok,Thailand,14359,51345,Operational,13.7524938,100.4935089,Pending,Pending,Check actual facility location and type
+FAC0119,Seoul Port 119,Port,Seoul,South Korea,10566,289696,Operational,37.5666791,126.9782914,Pending,Pending,Check actual facility location and type
+FAC0122,Dresden Port 122,Port,Dresden,Germany,11168,120524,Operational,51.0493286,13.7381437,Pending,Pending,Check actual facility location and type
+FAC0126,Warsaw Port 126,Port,Warsaw,Poland,7032,78559,Operational,52.2319581,21.0067249,Pending,Pending,Check actual facility location and type
+FAC0129,Dresden Port 129,Port,Dresden,Germany,3610,410095,Operational,51.0493286,13.7381437,Pending,Pending,Check actual facility location and type
+FAC0133,Penang Port 133,Port,Penang,Malaysia,13015,221421,Operational,5.4065013,100.2559077,Pending,Pending,Check actual facility location and type
+FAC0134,Osaka Port 134,Port,Osaka,Japan,9564,161310,Operational,34.6937569,135.5014539,Pending,Pending,Check actual facility location and type
+FAC0139,Eindhoven Port 139,Port,Eindhoven,Netherlands,10227,186356,Operational,51.4485569,5.4501225,Pending,Pending,Check actual facility location and type
+FAC0140,Dresden Port 140,Port,Dresden,Germany,8280,437687,Operational,51.0493286,13.7381437,Pending,Pending,Check actual facility location and type
+FAC0149,San Jose Port 149,Port,San Jose,USA,10495,263849,Operational,37.3361663,-121.890591,Pending,Pending,Check actual facility location and type
+FAC0150,Singapore Port 150,Port,Singapore,Singapore,13134,161521,Operational,1.2899175,103.8519072,Pending,Pending,Check actual facility location and type

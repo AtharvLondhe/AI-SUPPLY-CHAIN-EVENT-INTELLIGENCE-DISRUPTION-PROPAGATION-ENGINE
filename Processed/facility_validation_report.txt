@@ -1,0 +1,25 @@
+
+FACILITY DATA VALIDATION REPORT
+--------------------------------
+
+Total facilities loaded: 150
+Valid facilities: 150
+Invalid facilities: 0
+
+Duplicate Facility IDs: 0
+
+Missing values:
+FacilityID      0
+FacilityName    0
+FacilityType    0
+City            0
+Country         0
+Latitude        0
+Longitude       0
+
+Coordinate Reference System: EPSG:4326
+
+GeoJSON output: facilities_validated.geojson
+CSV output: facilities_validated.csv
+
+Validation completed.
