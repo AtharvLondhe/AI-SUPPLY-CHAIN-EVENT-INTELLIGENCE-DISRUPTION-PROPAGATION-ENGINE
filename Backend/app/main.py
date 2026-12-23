@@ -14,7 +14,7 @@ from app.config import RAW_DIR
 from app.database import get_db
 from app.errors import DataValidationError
 from app.logging_config import setup_logging
-from app.routers import entities, events, graph, ingest, jobs, lists, summary
+from app.routers import entities, events, graph, historical, ingest, jobs, lists, summary
 
 setup_logging()
 log = logging.getLogger("app")
@@ -35,6 +35,7 @@ app.include_router(jobs.router)
 app.include_router(events.router)
 app.include_router(entities.router)
 app.include_router(graph.router)
+app.include_router(historical.router)
 app.include_router(summary.router)
 
 CSV_NAMES = ["suppliers", "facilities", "products", "orders", "shipments", "events"]
